@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Turni operativi</title>
+<style>
+:root{
+  --bg:#f3f5f4; --surface:#ffffff; --ink:#1c2b33; --muted:#5b6b73;
+  --line:#d5dcdf; --accent:#0e5a63; --accent-ink:#ffffff;
+  --m:#b45309; --p:#1d4f91; --focus:#e08a00;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#12191d; --surface:#1b252b; --ink:#e8eef0; --muted:#9db0b8;
+    --line:#2f3d45; --accent:#59b7c2; --accent-ink:#0b1417;
+    --m:#f0a64a; --p:#7fb2ee; --focus:#ffb23e;
+  }
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0; background:var(--bg); color:var(--ink);
+  font:16px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  padding:env(safe-area-inset-top,0) 0 env(safe-area-inset-bottom,0);
+}
+.wrap{max-width:1100px; margin:0 auto; padding:20px 16px 40px}
+h1{font-size:1.6rem; margin:0 0 2px; letter-spacing:-.01em}
+.sub{color:var(--muted); margin:0 0 18px; font-size:.92rem}
+
+.days{display:flex; gap:8px; flex-wrap:wrap; margin-bottom:14px}
+.days button{
+  font:inherit; padding:9px 16px; border-radius:999px; cursor:pointer;
+  border:1.5px solid var(--line); background:var(--surface); color:var(--ink);
+}
+.days button[aria-pressed="true"]{background:var(--accent); border-color:var(--accent); color:var(--accent-ink); font-weight:600}
+.days small{opacity:.8; margin-left:6px}
+
+.filters{display:grid; grid-template-columns:1fr 1fr; gap:10px; margin-bottom:12px}
+.filters label{display:block; font-size:.85rem; color:var(--muted); margin-bottom:4px}
+.filters input{
+  width:100%; font:inherit; padding:11px 12px; border-radius:8px;
+  border:1.5px solid var(--line); background:var(--surface); color:var(--ink);
+}
+button:focus-visible,input:focus-visible{outline:3px solid var(--focus); outline-offset:2px}
+.count{color:var(--muted); font-size:.9rem; margin:6px 0 10px}
+
+table{width:100%; border-collapse:collapse; background:var(--surface); border:1px solid var(--line); border-radius:8px; overflow:hidden}
+th,td{padding:10px 12px; text-align:left; vertical-align:top; border-bottom:1px solid var(--line)}
+th{font-size:.85rem; color:var(--muted); font-weight:600; background:color-mix(in srgb,var(--surface) 85%,var(--line))}
+tbody tr:last-child td{border-bottom:0}
+.fascia{
+  display:inline-block; min-width:2em; text-align:center; font-weight:700;
+  padding:1px 8px; border-radius:6px; border:2px solid currentColor;
+}
+.fascia.M{color:var(--m)} .fascia.P{color:var(--p)}
+.loc{font-weight:600}
+.empty,.err{background:var(--surface); border:1px dashed var(--line); border-radius:8px; padding:22px; color:var(--muted)}
+.err{color:#b3261e; border-color:#b3261e}
+
+@media (max-width:720px){
+  .filters{grid-template-columns:1fr}
+  table,thead,tbody,tr,td{display:block}
+  table{background:none; border:0}
+  thead{position:absolute; left:-9999px}
+  tr{background:var(--surface); border:1px solid var(--line); border-radius:10px; padding:10px 12px; margin-bottom:10px}
+  td{border:0; padding:3px 0; display:flex; gap:10px}
+  td::before{content:attr(data-label); flex:0 0 92px; color:var(--muted); font-size:.85rem; padding-top:2px}
+  td.vuoto{display:none}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>Turni operativi</h1>
+  <p class="sub" id="agg">Caricamento in corso…</p>
+
+  <div class="days" id="days" role="group" aria-label="Giorno"></div>
+
+  <div class="filters">
+    <div><label for="q-cognome">Cognome</label><input id="q-cognome" type="search" autocomplete="off" placeholder="Per esempio Rossi"></div>
+    <div><label for="q-loc">Località</label><input id="q-loc" type="search" autocomplete="off" placeholder="Per esempio Milano"></div>
+  </div>
+
+  <div class="count" id="count" aria-live="polite"></div>
+  <div id="out"></div>
+</div>
+
+<script>
+(function(){
+  var COLS=[["fascia","Fascia"],["funzionario","Funzionario"],["tipologia","Tipologia"],["localita","Località"],["cliente","Cliente"],["indirizzo","Indirizzo"]];
+  var ORDER=["data","fascia","funzionario","tipologia","localita","cliente","indirizzo"];
+  var ALIAS={data:"data",giorno:"data",fascia:"fascia",turno:"fascia",funzionario:"funzionario",cognome:"funzionario",nome:"funzionario",operatore:"funzionario",
+    tipologia:"tipologia",tipo:"tipologia",localita:"localita",sede:"localita",luogo:"localita",cliente:"cliente",ente:"cliente",indirizzo:"indirizzo"};
+  var rows=[], dates=[], current=null;
+  var $=function(id){return document.getElementById(id)};
+
+  function norm(k){return String(k).toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/[^a-z]/g,"")}
+  function plain(s){return String(s==null?"":s).toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"")}
+  function pad(n){return (n<10?"0":"")+n}
+  function iso(s){
+    s=String(s||"").trim(); var m;
+    if((m=s.match(/(\d{1,2})[\/.\-](\d{1,2})[\/.\-](\d{4})/))) return m[3]+"-"+pad(+m[2])+"-"+pad(+m[1]);
+    if((m=s.match(/(\d{4})-(\d{2})-(\d{2})/))) return m[1]+"-"+m[2]+"-"+m[3];
+    return "";
+  }
+  function label(i){var p=i.split("-");return p[2]+"/"+p[1]+"/"+p[0]}
+  function dayISO(offset){var d=new Date();d.setDate(d.getDate()+offset);return d.getFullYear()+"-"+pad(d.getMonth()+1)+"-"+pad(d.getDate())}
+
+  function toRow(r,fallbackDate){
+    var o={};
+    if(Array.isArray(r)){ORDER.forEach(function(k,i){o[k]=r[i]})}
+    else{Object.keys(r).forEach(function(k){var a=ALIAS[norm(k)];if(a)o[a]=r[k]})}
+    if(!o.data&&fallbackDate)o.data=fallbackDate;
+    o.iso=iso(o.data);
+    ["fascia","funzionario","tipologia","localita","cliente","indirizzo"].forEach(function(k){o[k]=String(o[k]==null?"":o[k]).trim()});
+    return o;
+  }
+  function extract(json){
+    var list=[], updated="";
+    if(Array.isArray(json)){list=json.map(function(r){return toRow(r)})}
+    else if(json&&typeof json==="object"){
+      Object.keys(json).forEach(function(k){
+        var n=norm(k), v=json[k];
+        if(/aggiorn|updated|generat|ultimo/.test(n)&&typeof v==="string")updated=v;
+      });
+      Object.keys(json).forEach(function(k){
+        var v=json[k];
+        if(Array.isArray(v)){
+          var d=iso(k);
+          v.forEach(function(r){list.push(toRow(r,d?k:""))});
+        }else if(v&&typeof v==="object"&&!Array.isArray(v)){
+          Object.keys(v).forEach(function(k2){
+            if(Array.isArray(v[k2])){var d2=iso(k2);v[k2].forEach(function(r){list.push(toRow(r,d2?k2:""))})}
+          });
+        }
+      });
+    }
+    return {list:list.filter(function(r){return r.iso}),updated:updated};
+  }
+
+  function esc(el,text){el.textContent=text;return el}
+  function renderDays(){
+    var box=$("days"); box.innerHTML="";
+    dates.forEach(function(d){
+      var b=document.createElement("button"); b.type="button";
+      b.setAttribute("aria-pressed",String(d===current));
+      var t=d===dayISO(0)?"Oggi":d===dayISO(1)?"Domani":label(d);
+      b.appendChild(document.createTextNode(t));
+      if(t==="Oggi"||t==="Domani"){var s=document.createElement("small");s.textContent=label(d).slice(0,5);b.appendChild(s)}
+      b.onclick=function(){current=d;renderDays();render()};
+      box.appendChild(b);
+    });
+  }
+  function render(){
+    var qc=plain($("q-cognome").value.trim()), ql=plain($("q-loc").value.trim());
+    var res=rows.filter(function(r){
+      return r.iso===current && (!qc||plain(r.funzionario).indexOf(qc)>-1) && (!ql||plain(r.localita).indexOf(ql)>-1);
+    }).sort(function(a,b){
+      return (a.fascia>b.fascia?1:a.fascia<b.fascia?-1:0)||a.funzionario.localeCompare(b.funzionario,"it");
+    });
+    var out=$("out"); out.innerHTML="";
+    $("count").textContent=res.length+(res.length===1?" turno":" turni")+(current?" il "+label(current):"");
+    if(!res.length){
+      var e=document.createElement("div");e.className="empty";
+      e.textContent="Nessun turno trovato. Si può provare a cambiare giorno o a modificare i filtri.";
+      out.appendChild(e);return;
+    }
+    var table=document.createElement("table"), thead=document.createElement("thead"), hr=document.createElement("tr");
+    COLS.forEach(function(c){var th=document.createElement("th");th.scope="col";th.textContent=c[1];hr.appendChild(th)});
+    thead.appendChild(hr); table.appendChild(thead);
+    var tb=document.createElement("tbody");
+    res.forEach(function(r){
+      var tr=document.createElement("tr");
+      COLS.forEach(function(c){
+        var td=document.createElement("td"); td.setAttribute("data-label",c[1]);
+        var v=r[c[0]];
+        if(!v){td.className="vuoto"}
+        if(c[0]==="fascia"){var s=document.createElement("span");s.className="fascia "+v.toUpperCase().charAt(0);s.textContent=v;td.appendChild(s)}
+        else if(c[0]==="localita"){var s2=document.createElement("span");s2.className="loc";s2.textContent=v;td.appendChild(s2)}
+        else td.textContent=v;
+        tr.appendChild(td);
+      });
+      tb.appendChild(tr);
+    });
+    table.appendChild(tb); out.appendChild(table);
+  }
+
+  $("q-cognome").addEventListener("input",render);
+  $("q-loc").addEventListener("input",render);
+
+  fetch("turni.json?v="+Date.now(),{cache:"no-store"})
+    .then(function(r){if(!r.ok)throw new Error("HTTP "+r.status);return r.json()})
+    .then(function(json){
+      var x=extract(json); rows=x.list;
+      dates=Array.from(new Set(rows.map(function(r){return r.iso}))).sort();
+      if(!dates.length){
+        $("agg").textContent="Nessun dato disponibile.";
+        var e=document.createElement("div");e.className="empty";
+        e.textContent="Il file dei turni è vuoto. Si può riprovare dopo il prossimo aggiornamento automatico.";
+        $("out").appendChild(e);return;
+      }
+      var today=dayISO(0);
+      current=dates.indexOf(today)>-1?today:(dates.filter(function(d){return d>=today})[0]||dates[dates.length-1]);
+      $("agg").textContent=x.updated?"Aggiornato: "+x.updated:"Aggiornamento automatico ogni giorno";
+      renderDays(); render();
+    })
+    .catch(function(err){
+      $("agg").textContent="";
+      var e=document.createElement("div");e.className="err";
+      e.textContent="Non è stato possibile caricare i turni ("+err.message+"). Si può riprovare tra qualche minuto.";
+      $("out").appendChild(e);
+    });
+})();
+</script>
+</body>
+</html>
