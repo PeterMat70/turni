@@ -7,7 +7,7 @@ from bs4 import BeautifulSoup
 
 LISTA = "https://www.ilportaledellautomobilista.it/gms/turni/19"   # pagina "Turni operativi"
 UA = {"User-Agent": "Mozilla/5.0 (turni-app; uso personale)"}
-INCLUDI_ISPETTORI = True   # True = aggiunge anche gli ispettori autorizzati (PDF "IA-...")
+INCLUDI_ISPETTORI = False   # True = aggiunge anche gli ispettori autorizzati (PDF "IA-...")
 
 
 # ---------- lettura del testo dal PDF ----------
