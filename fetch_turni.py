@@ -5,7 +5,7 @@ import requests
 from bs4 import BeautifulSoup
 from parse_pdf import parse
 
-LISTA = "https://www.ilportaledellautomobilista.it/gms/turni/23"   # pagina "Turni operativi"
+LISTA = "https://www.ilportaledellautomobilista.it/gms/turni/19"   # pagina "Turni operativi"
 UA = {"User-Agent": "Mozilla/5.0 (turni-app; uso personale)"}
 
 def main():
