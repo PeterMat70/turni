@@ -30,6 +30,7 @@ def main():
         raise SystemExit("Nessun turno trovato: non sovrascrivo turni.json")
     out = {"aggiornato": datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="minutes"),
            "fonte": LISTA, "giorni": giorni}
+    os.makedirs("docs", exist_ok=True)
     with open("docs/turni.json", "w", encoding="utf-8") as f:
         json.dump(out, f, ensure_ascii=False, indent=1)
 
