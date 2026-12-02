@@ -166,17 +166,18 @@ tbody tr:last-child td{border-bottom:0}
       e.textContent="Nessun turno trovato. Si può provare a cambiare giorno o a modificare i filtri.";
       out.appendChild(e);return;
     }
+    var cols=COLS.filter(function(c){return res.some(function(r){return r[c[0]]})});
     var table=document.createElement("table"), thead=document.createElement("thead"), hr=document.createElement("tr");
-    COLS.forEach(function(c){var th=document.createElement("th");th.scope="col";th.textContent=c[1];hr.appendChild(th)});
+    cols.forEach(function(c){var th=document.createElement("th");th.scope="col";th.textContent=c[1];hr.appendChild(th)});
     thead.appendChild(hr); table.appendChild(thead);
     var tb=document.createElement("tbody");
     res.forEach(function(r){
       var tr=document.createElement("tr");
-      COLS.forEach(function(c){
+      cols.forEach(function(c){
         var td=document.createElement("td"); td.setAttribute("data-label",c[1]);
         var v=r[c[0]];
         if(!v){td.className="vuoto"}
-        if(c[0]==="fascia"){var s=document.createElement("span");s.className="fascia "+v.toUpperCase().charAt(0);s.textContent=v;td.appendChild(s)}
+        if(c[0]==="fascia"&&v){var s=document.createElement("span");s.className="fascia "+v.toUpperCase().charAt(0);s.textContent=v;td.appendChild(s)}
         else if(c[0]==="localita"){var s2=document.createElement("span");s2.className="loc";s2.textContent=v;td.appendChild(s2)}
         else td.textContent=v;
         tr.appendChild(td);
