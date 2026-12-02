@@ -1,26 +1,8 @@
 {
- "aggiornato": "2026-12-02T16:19+01:00",
+ "aggiornato": "2026-12-02T16:26+01:00",
  "fonte": "https://www.ilportaledellautomobilista.it/gms/turni/19",
  "giorni": {
   "03/12/2026": [
-   {
-    "data": "03/12/2026",
-    "fascia": "",
-    "funzionario": "Camurani Cristian",
-    "tipologia": "Ispettore autorizzato",
-    "localita": "San Giovanni in Persiceto (BO)",
-    "cliente": "Ac San Lazzaro",
-    "indirizzo": "Martini - Via Sabin , 37"
-   },
-   {
-    "data": "03/12/2026",
-    "fascia": "",
-    "funzionario": "Di Candia Gherard",
-    "tipologia": "Ispettore autorizzato",
-    "localita": "Sassuolo (MO)",
-    "cliente": "D-truck Ag Due Assi 1189",
-    "indirizzo": "Via Emilia Romagna, 54"
-   },
    {
     "data": "03/12/2026",
     "fascia": "M",
@@ -167,33 +149,6 @@
    }
   ],
   "02/12/2026": [
-   {
-    "data": "02/12/2026",
-    "fascia": "",
-    "funzionario": "Giannini Daniele",
-    "tipologia": "Ispettore autorizzato",
-    "localita": "San Felice Sul Panaro (MO)",
-    "cliente": "Eredi Negri Sergio Di Negri Denni E C Snc Ag Acs 1173",
-    "indirizzo": "Via Fermi , 77"
-   },
-   {
-    "data": "02/12/2026",
-    "fascia": "",
-    "funzionario": "Matteucci Matteo",
-    "tipologia": "Ispettore autorizzato",
-    "localita": "Campogalliano (MO)",
-    "cliente": "Ditta Trasporti Internazionali Transmec Spa",
-    "indirizzo": "Via Ponte Alto , 32"
-   },
-   {
-    "data": "02/12/2026",
-    "fascia": "",
-    "funzionario": "Taddei Marco",
-    "tipologia": "Ispettore autorizzato",
-    "localita": "Sassuolo (MO)",
-    "cliente": "Garad Srl Ag Due Assi 1189",
-    "indirizzo": "Via Valle D'Aosta, 52"
-   },
    {
     "data": "02/12/2026",
     "fascia": "M",
