@@ -1,0 +1,559 @@
+{
+ "aggiornato": "2026-12-02T11:22+00:00",
+ "fonte": "https://www.ilportaledellautomobilista.it/gms/turni/23",
+ "giorni": {
+  "03/12/2026": [
+   {
+    "data": "03/12/2026",
+    "fascia": "M",
+    "funzionario": "BERTASIO STEFANO",
+    "tipologia": "Revisioni (1769410)",
+    "localita": "Brescia (BS) - SEDE",
+    "cliente": "M011 - PISTA 2",
+    "indirizzo": "Via A. Grandi 1 - Brescia, tel."
+   },
+   {
+    "data": "03/12/2026",
+    "fascia": "M",
+    "funzionario": "CACCAVALE UGO",
+    "tipologia": "Revisioni (1769379)",
+    "localita": "Brescia (BS) - SEDE",
+    "cliente": "M000 - PISTA 1",
+    "indirizzo": "Via A. Grandi 1 - Brescia, tel."
+   },
+   {
+    "data": "03/12/2026",
+    "fascia": "M",
+    "funzionario": "DI LORENZO ANDREA",
+    "tipologia": "Patenti Teorie Informatizzate - Aula 01 (1807513)",
+    "localita": "Brescia (BS) - SEDE",
+    "cliente": "M016 - TEORIE",
+    "indirizzo": "Via A. Grandi 1 - Brescia, tel."
+   },
+   {
+    "data": "03/12/2026",
+    "fascia": "M",
+    "funzionario": "GATTO MATTEO",
+    "tipologia": "Patenti D/DE/CE/C/BE guide (1789183)",
+    "localita": "Brescia (BS)",
+    "cliente": "ABA1 - A.B.A.",
+    "indirizzo": "VIA CASTAGNA 39 - BRESCIA, tel.0303700826"
+   },
+   {
+    "data": "03/12/2026",
+    "fascia": "M",
+    "funzionario": "MARZIA ANGELO",
+    "tipologia": "Collaudi (1807157)",
+    "localita": "Prevalle (BS)",
+    "cliente": "C131 - CARNOVALI SPA",
+    "indirizzo": "VIA INDUSTRIALE 2 - PREVALLE, tel.030604084"
+   },
+   {
+    "data": "03/12/2026",
+    "fascia": "M",
+    "funzionario": "MENSI FABIO ANTONIO",
+    "tipologia": "Esami Insegnanti/Istruttori (1808523)",
+    "localita": "Brescia (BS)",
+    "cliente": "P003 - ESAMI INSEGNANTE - ISTRUTTORE",
+    "indirizzo": "P.ZA TEBALDO BRUSATO - BRESCIA, tel."
+   },
+   {
+    "data": "03/12/2026",
+    "fascia": "M",
+    "funzionario": "OTTELLI MATTEO",
+    "tipologia": "Esame patente nautica - pratica (1807277)",
+    "localita": "Desenzano del Garda (BS)",
+    "cliente": "N001 - NAUTICA MARI!",
+    "indirizzo": "+ - DESENZANO D/G, tel."
+   },
+   {
+    "data": "03/12/2026",
+    "fascia": "M",
+    "funzionario": "SOCCI DANIELE",
+    "tipologia": "Collaudi (1769433)",
+    "localita": "Brescia (BS) - SEDE",
+    "cliente": "M013 - PISTA 4",
+    "indirizzo": "Via A. Grandi 1 - Brescia, tel."
+   },
+   {
+    "data": "03/12/2026",
+    "fascia": "P",
+    "funzionario": "BERTASIO STEFANO",
+    "tipologia": "Collaudi (1804545)",
+    "localita": "Brescia (BS)",
+    "cliente": "C031 - ITALIA SRL",
+    "indirizzo": "Via DEL MELLA 27/29 - BRESCIA, tel."
+   },
+   {
+    "data": "03/12/2026",
+    "fascia": "P",
+    "funzionario": "BRUGALETTA SILVIA",
+    "tipologia": "Patenti B/AM/A1 guide (1789188)",
+    "localita": "Edolo (BS)",
+    "cliente": "0372 - AU AGENZIA AUTOSCUOLA PORRO",
+    "indirizzo": "VIA G. MARCONI, 31 - EDOLO, tel.331/2412481"
+   },
+   {
+    "data": "03/12/2026",
+    "fascia": "P",
+    "funzionario": "BUONO GLORIA",
+    "tipologia": "Patenti B/AM/A1 guide (1789193)",
+    "localita": "Brescia (BS) CABR 1 VIA SORBANELLA",
+    "cliente": "CABR - C.A.B.R.",
+    "indirizzo": "VIA L. ABBIATI 13 - BRESCIA, tel.0303540286"
+   },
+   {
+    "data": "03/12/2026",
+    "fascia": "P",
+    "funzionario": "BURSESE SALVATORE",
+    "tipologia": "Patenti B/AM/A1 guide (1789189)",
+    "localita": "Roncadelle (BS)",
+    "cliente": "0119 - AU RONCADELLE",
+    "indirizzo": "P.CISMONDI N.38 - RONCADELLE, tel.0302587016"
+   },
+   {
+    "data": "03/12/2026",
+    "fascia": "P",
+    "funzionario": "BUSI ANTONELLA",
+    "tipologia": "Esame CQC (1769526)",
+    "localita": "Brescia (BS) - SEDE",
+    "cliente": "M002 - ESAMI CQC",
+    "indirizzo": "Via A. Grandi 1 - Brescia, tel."
+   },
+   {
+    "data": "03/12/2026",
+    "fascia": "P",
+    "funzionario": "CACCAVALE UGO",
+    "tipologia": "Esame patente nautica - pratica (1807164)",
+    "localita": "Toscolano-Maderno (BS) Lungolago Zanardelli 35",
+    "cliente": "NOOO - NAUTICA GARDA YACHTING",
+    "indirizzo": "VIA CREMONA 60/C - BRESCIA, tel.030 2943299"
+   },
+   {
+    "data": "03/12/2026",
+    "fascia": "P",
+    "funzionario": "CADE! DANILO",
+    "tipologia": "Patenti B/AM/A1 guide (1789186)",
+    "localita": "Desenzano de! Garda (BS)",
+    "cliente": "0656 - AU DESENZANESE",
+    "indirizzo": "VIA DE GASPERI 3 - DESENZANO DEL GARDA, tel."
+   },
+   {
+    "data": "03/12/2026",
+    "fascia": "P",
+    "funzionario": "COLOMBI SILVIO",
+    "tipologia": "Esame patente nautica - pratica (1807170)",
+    "localita": "Salo (BS)",
+    "cliente": "NO05 - NAUTICA GARDA",
+    "indirizzo": "*.* tel."
+   },
+   {
+    "data": "03/12/2026",
+    "fascia": "P",
+    "funzionario": "DI LORENZO ANDREA",
+    "tipologia": "Patenti A/B/AM guide (1789192)",
+    "localita": "Brescia (BS) Via Collebeato, 12 (PARCHEGGIO POLIVALENTE)",
+    "cliente": "ABA1 - A.B.A.",
+    "indirizzo": "VIA CASTAGNA 39 - BRESCIA, tel.0303700826"
+   },
+   {
+    "data": "03/12/2026",
+    "fascia": ">)",
+    "funzionario": "GALATI GIUSEPPE",
+    "tipologia": "Revisioni esterne (1804543)",
+    "localita": "Montichiari (BS) Via Louis Blériot, (PRESSO CENTRO REVISIONI TVR)",
+    "cliente": "1169 - AG CP AUTO DI ROSSETTI GIORDANO",
+    "indirizzo": "VIA BRIXIA ZUST 19 - BRESCIA, tel.0303581580"
+   },
+   {
+    "data": "03/12/2026",
+    "fascia": "P",
+    "funzionario": "GATTO MATTEO",
+    "tipologia": "Revisioni esterne per Ingegneri (1804544)",
+    "localita": "Pian Camuno (BS) FRASSI via delle sorti,4",
+    "cliente": "1379 - AG CONSULENZA TRASPORTI EFFE B S.N.C. DI BIANCHINI E &C",
+    "indirizzo": "VIA FAEDE 3/A - ESINE, tel.0364360275"
+   },
+   {
+    "data": "03/12/2026",
+    "fascia": "P",
+    "funzionario": "MARZIA ANGELO",
+    "tipologia": "Revisioni esterne (1804541)",
+    "localita": "Montichiari (BS) Via Louis Blériot, (PRESSO CENTRO REVISIONI TVR)",
+    "cliente": "1127 - AG LA BRESCIANA",
+    "indirizzo": "VIA SANDRO PERTINI 16 - SAN ZENO NAVIGLIO, tel.030 3365460"
+   },
+   {
+    "data": "03/12/2026",
+    "fascia": "P",
+    "funzionario": "MASSARO ANGELO",
+    "tipologia": "Patenti B/AM/A1 guide (1789187)",
+    "localita": "Gavardo (BS) via della Ferrovia 6/a",
+    "cliente": "0332 - AU GARDA",
+    "indirizzo": "VIA DELLA FERROVIA 6/A - GAVARDO, tel.0365373331"
+   },
+   {
+    "data": "03/12/2026",
+    "fascia": ">)",
+    "funzionario": "MENSI FABIO ANTONIO",
+    "tipologia": "Patenti D/DE/CE/C/BE guide (1789194)",
+    "localita": "Castiglione delle Stiviere (MN) Esami Superiori - Via Maifreni n. 45",
+    "cliente": "0351 - AU AZZONI",
+    "indirizzo": "VIALE MAIFRENI, 45 - CASTIGLIONE Delle Stiviere, tel.0376 638131"
+   },
+   {
+    "data": "03/12/2026",
+    "fascia": "P",
+    "funzionario": "MUSIO GIUSEPPE",
+    "tipologia": "Patenti B/AM/A1 guide (1789185)",
+    "localita": "Concesio (BS)",
+    "cliente": "0207 - LE CONCESIO SNC",
+    "indirizzo": "VIA E.MATTEI, 139 - CONCESIO, tel.0302752665"
+   },
+   {
+    "data": "03/12/2026",
+    "fascia": "P",
+    "funzionario": "ORIZIO MARINA",
+    "tipologia": "Patenti B/AM/A1 guide (1789184)",
+    "localita": "Darfo Boario Terme (BS)",
+    "cliente": "0115 - AU DIEGO",
+    "indirizzo": "P.LE DONATORI DI SANGUE, 8 - DARFO BOARIO TERME, tel.0364/53.15.44"
+   },
+   {
+    "data": "03/12/2026",
+    "fascia": "P",
+    "funzionario": "OTTELLI MATTEO",
+    "tipologia": "Collaudi (1804540)",
+    "localita": "Brescia (BS)",
+    "cliente": "C055 - VENIERI",
+    "indirizzo": "VIA CASTAGNA 11 - BRESCIA, tel."
+   },
+   {
+    "data": "03/12/2026",
+    "fascia": "P",
+    "funzionario": "PICENNI TIZIANA",
+    "tipologia": "Patenti B/AM/A1 guide (1789190)",
+    "localita": "Odolo (BS)",
+    "cliente": "0309 - AU VALLESABBIA ODOLO",
+    "indirizzo": "VIA CARLI,2 - ODOLO, tel.0365862402"
+   },
+   {
+    "data": "03/12/2026",
+    "fascia": "P",
+    "funzionario": "SARTORI DIEGO",
+    "tipologia": "Revisioni esterne (1804542)",
+    "localita": "Puegnago sul Garda (BS) OFF GENTILINI V. Nazionale 57",
+    "cliente": "1105 - AG BOLETT|",
+    "indirizzo": "SNC NAZIONALE - PUEGNAGO DEL GARDA, tel.0365554260"
+   },
+   {
+    "data": "03/12/2026",
+    "fascia": "P",
+    "funzionario": "SOCCI DANIELE",
+    "tipologia": "Collaudi (1804539)",
+    "localita": "Ghedi (BS)",
+    "cliente": "C034 - L'IDEALCAR",
+    "indirizzo": "Via Artigianale 6/18 - GHEDI, tel."
+   },
+   {
+    "data": "03/12/2026",
+    "fascia": "P",
+    "funzionario": "VALLADARES GONZALEZ JENNYFER JADYRA",
+    "tipologia": "Patenti B/AM/A1 guide (1789191)",
+    "localita": "Mazzano (BS)",
+    "cliente": "0327 - AU VALLECAMONICA DI CAMPA GROUP SNC",
+    "indirizzo": "VIA MAZZINI 25 - MAZZANO, tel."
+   },
+   {
+    "data": "03/12/2026",
+    "fascia": ">)",
+    "funzionario": "VANTAGGIATO MAURIZIO (A)",
+    "tipologia": "Revisioni esterne (1804546)",
+    "localita": "Roncadelle (BS) OFFICIA CORTES! DIESEL via Fratelli Cervi, 9",
+    "cliente": "1380 - AGENZIA RAFFAELE SNC DI BIENA ANNAMARIA E C.",
+    "indirizzo": "P.LE EUROPA 15 - SAREZZO, tel."
+   },
+   {
+    "data": "03/12/2026",
+    "fascia": "MP",
+    "funzionario": "MESSINA SEBASTIANO (IA)",
+    "tipologia": "Revisioni esterne (1803852)",
+    "localita": "Calvisano (BS) OFF MARTELENGO via dell'industria, 5",
+    "cliente": "1169 - AG CP AUTO DI ROSSETTI GIORDANO",
+    "indirizzo": "VIA BRIXIA ZUST 19 - BRESCIA, tel.0303581580"
+   }
+  ],
+  "02/12/2026": [
+   {
+    "data": "02/12/2026",
+    "fascia": "M",
+    "funzionario": "GATTO MATTEO",
+    "tipologia": "Revisioni per Ingegneri (1769448)",
+    "localita": "Brescia (BS) - SEDE",
+    "cliente": "M043 - PISTA 2 INGEGNERE",
+    "indirizzo": "VIA ACHILLE GRANDI - BRESCIA, tel."
+   },
+   {
+    "data": "02/12/2026",
+    "fascia": "M",
+    "funzionario": "MARZIA ANGELO",
+    "tipologia": "Collaudi (1804531)",
+    "localita": "Verolanuova (BS)",
+    "cliente": "C135 - M.E.T.A. ALLESTIMENTI SRL",
+    "indirizzo": "Via Civilta del lavoro n. 8 - VEROLANUOVA, tel.0309360476"
+   },
+   {
+    "data": "02/12/2026",
+    "fascia": "M",
+    "funzionario": "MENSI FABIO ANTONIO",
+    "tipologia": "Collaudi (1804532)",
+    "localita": "Manerbio (BS)",
+    "cliente": "C072 - DIVITEC SRL",
+    "indirizzo": "Via Degli Artigiani , 22 - BAGNOLO MELLA, tel.030 6820989"
+   },
+   {
+    "data": "02/12/2026",
+    "fascia": "M",
+    "funzionario": "MUSIO GIUSEPPE",
+    "tipologia": "Patenti Teorie Informatizzate - Aula 01 (1769480)",
+    "localita": "Brescia (BS) - SEDE",
+    "cliente": "M016 - TEORIE",
+    "indirizzo": "Via A. Grandi 1 - Brescia, tel."
+   },
+   {
+    "data": "02/12/2026",
+    "fascia": "M",
+    "funzionario": "SOCCI DANIELE",
+    "tipologia": "Revisioni (1769378)",
+    "localita": "Brescia (BS) - SEDE",
+    "cliente": "M000 - PISTA 1",
+    "indirizzo": "Via A. Grandi 1 - Brescia, tel."
+   },
+   {
+    "data": "02/12/2026",
+    "fascia": "P",
+    "funzionario": "AMADIO DAVIDE",
+    "tipologia": "Patenti A/B/AM guide (1789168)",
+    "localita": "Breno (BS)",
+    "cliente": "0645 - AU CHRISTIAN",
+    "indirizzo": "VIA DEL LANICO 71 - MALEGNO, tel.0364344208"
+   },
+   {
+    "data": "02/12/2026",
+    "fascia": "P",
+    "funzionario": "BERTASIO STEFANO",
+    "tipologia": "Collaudi (1804533)",
+    "localita": "Montichiari (BS)",
+    "cliente": "C022 - CO.ME.AR - MOLINARI S.P.A.",
+    "indirizzo": "Via Deledda 39 - MONTICHIARI, tel.030 9961741"
+   },
+   {
+    "data": "02/12/2026",
+    "fascia": "P",
+    "funzionario": "BUONO GLORIA",
+    "tipologia": "Patenti A/B/AM guide (1789170)",
+    "localita": "Bedizzole (BS)",
+    "cliente": "0123 - AU MORI BEDIZZOLE",
+    "indirizzo": "VIA FIAMME VERDI,8 - BEDIZZOLE, tel."
+   },
+   {
+    "data": "02/12/2026",
+    "fascia": "P",
+    "funzionario": "BURSESE SALVATORE",
+    "tipologia": "Patenti B/AM/A1 guide (1789172)",
+    "localita": "Carpenedolo (BS)",
+    "cliente": "0320 - AU SAN GIORGIO",
+    "indirizzo": "VIA PAOLO VI, 5 - CARPENEDOLO, tel."
+   },
+   {
+    "data": "02/12/2026",
+    "fascia": "P",
+    "funzionario": "CACCAVALE UGO",
+    "tipologia": "Collaudi (1804535)",
+    "localita": "Brescia (BS) Via Giuseppe Bertoli 5 (c\\o Officina Benzoni)",
+    "cliente": "G036 - GPL BENZONI",
+    "indirizzo": "VIA BERTOLI 5 - BRESCIA, tel."
+   },
+   {
+    "data": "02/12/2026",
+    "fascia": "P",
+    "funzionario": "CADE! DANILO",
+    "tipologia": "Patenti B/AM/A1 guide (1789173)",
+    "localita": "Adro (BS)",
+    "cliente": "0629 - AU CORTEFRANCA",
+    "indirizzo": "VIA PROVINCIALE, 48 - ADRO, tel.030/7356203"
+   },
+   {
+    "data": "02/12/2026",
+    "fascia": "P",
+    "funzionario": "COLOMBI SILVIO",
+    "tipologia": "Patenti B/AM/A1 guide (1789169)",
+    "localita": "Gardone Val Trompia (BS)",
+    "cliente": "0633 - AU ROMA",
+    "indirizzo": "VIA FABIO FILZI, 11/1 - GARDONE VAL TROMPIA, tel.030/89.12.697"
+   },
+   {
+    "data": "02/12/2026",
+    "fascia": "P",
+    "funzionario": "DESIDERATI ALESSANDRA",
+    "tipologia": "Patenti B/AM/A1 guide (1789176)",
+    "localita": "Orzinuovi (BS)",
+    "cliente": "0333 - AU TRE",
+    "indirizzo": "Via Enrico Berlinguer 3 - ORZINUOVI, tel.030944319"
+   },
+   {
+    "data": "02/12/2026",
+    "fascia": "P",
+    "funzionario": "DI LORENZO ANDREA",
+    "tipologia": "Patenti A/B/AM guide (1789166)",
+    "localita": "Ghedi (BS)",
+    "cliente": "0824 - AU FEDRO",
+    "indirizzo": "VIA MATTEOTTI 51 - GHEDI, tel.030/95.16.07"
+   },
+   {
+    "data": "02/12/2026",
+    "fascia": "P",
+    "funzionario": "FERRAZZI MARIA GRAZIA",
+    "tipologia": "Patenti A/B/AM guide (1789178)",
+    "localita": "Manerbio (BS)",
+    "cliente": "0825 - AU GUS",
+    "indirizzo": "PIAZZA ITALIA, 17/A - MANERBIO, tel.0309382353"
+   },
+   {
+    "data": "02/12/2026",
+    "fascia": "P",
+    "funzionario": "GALATI GIUSEPPE",
+    "tipologia": "Collaudi (1804752)",
+    "localita": "Brescia (BS)",
+    "cliente": "C031 - ITALIA SRL",
+    "indirizzo": "Via DEL MELLA 27/29 - BRESCIA, tel."
+   },
+   {
+    "data": "02/12/2026",
+    "fascia": "P",
+    "funzionario": "GATTO MATTEO",
+    "tipologia": "Patenti D/DE/CE/C/BE guide (1789181)",
+    "localita": "Gavardo (BS) Esami Superiori",
+    "cliente": "0323 - AU GARDA",
+    "indirizzo": "VIA FERMI 7 - SALO, tel.0365/521960"
+   },
+   {
+    "data": "02/12/2026",
+    "fascia": ">)",
+    "funzionario": "MARZIA ANGELO",
+    "tipologia": "Patenti D/DE/CE/C/BE guide (1789182)",
+    "localita": "Ghedi (BS) Esami Superiori",
+    "cliente": "AIR1 - ALR.",
+    "indirizzo": "VIA BRESCIA 8 - GOTTOLENGO, tel.0307435029"
+   },
+   {
+    "data": "02/12/2026",
+    "fascia": "P",
+    "funzionario": "MASSARO ANGELO",
+    "tipologia": "Patenti B/AM/A1 guide (1789167)",
+    "localita": "Ospitaletto (BS)",
+    "cliente": "0210 - AU PILOTTI SRL",
+    "indirizzo": "VIA PADANA SUPER. 5 - OSPITALETTO, tel.030641218"
+   },
+   {
+    "data": "02/12/2026",
+    "fascia": "P",
+    "funzionario": "MENSI FABIO ANTONIO",
+    "tipologia": "Revisioni esterne (1804536)",
+    "localita": "Montichiari (BS) Via Louis Blériot, (PRESSO CENTRO REVISIONI TVR)",
+    "cliente": "1169 - AG CP AUTO DI ROSSETTI GIORDANO",
+    "indirizzo": "VIA BRIXIA ZUST 19 - BRESCIA, tel.0303581580"
+   },
+   {
+    "data": "02/12/2026",
+    "fascia": "P",
+    "funzionario": "MUSIO GIUSEPPE",
+    "tipologia": "Patenti B/AM/A1 guide (1789177)",
+    "localita": "Montichiari (BS)",
+    "cliente": "0623 - AU SAN GIORGIO",
+    "indirizzo": "VIA G A POLI 22 - MONTICHIARI, tel.030.9960035"
+   },
+   {
+    "data": "02/12/2026",
+    "fascia": ">)",
+    "funzionario": "ORIZIO MARINA",
+    "tipologia": "Patenti B/AM/A1 guide (1789180)",
+    "localita": "Castiglione delle Stiviere (MN) via Maifreni n. 45",
+    "cliente": "0351 - AU AZZONI",
+    "indirizzo": "VIALE MAIFRENI, 45 - CASTIGLIONE Delle Stiviere, tel.0376 638131"
+   },
+   {
+    "data": "02/12/2026",
+    "fascia": "P",
+    "funzionario": "OTTELLI MATTEO",
+    "tipologia": "Patenti B/AM/A1 guide (1789179)",
+    "localita": "Brescia (BS) CABR 1 VIA SORBANELLA",
+    "cliente": "CABR - C.A.B.R.",
+    "indirizzo": "VIA L. ABBIATI 13 - BRESCIA, tel.0303540286"
+   },
+   {
+    "data": "02/12/2026",
+    "fascia": "P",
+    "funzionario": "PEDERIVA MARIA",
+    "tipologia": "Patenti B/AM/A1 guide (1789174)",
+    "localita": "Manerba del Garda (BS)",
+    "cliente": "0321 - AU AUTOSCUOLA MAX",
+    "indirizzo": "VIA ZANARDELLI 32 - MANERBA DEL GARDA, tel.0365552431"
+   },
+   {
+    "data": "02/12/2026",
+    "fascia": "P",
+    "funzionario": "PICENNI TIZIANA",
+    "tipologia": "Patenti B/AM/A1 guide (1789171)",
+    "localita": "Gussago (BS)",
+    "cliente": "0612 - AU GUSSAGO",
+    "indirizzo": "VIA IV NOVEMBRE 98 - GUSSAGO, tel."
+   },
+   {
+    "data": "02/12/2026",
+    "fascia": "P",
+    "funzionario": "SALVETTI CAMILLA",
+    "tipologia": "Patenti B/AM/A1 guide (1789175)",
+    "localita": "Vobarno (BS)",
+    "cliente": "0821 - AU VOBARNO",
+    "indirizzo": "VIA C BATTISTI 39 - VOBARNO, tel.036561303"
+   },
+   {
+    "data": "02/12/2026",
+    "fascia": "P",
+    "funzionario": "SARTORI DIEGO",
+    "tipologia": "Revisioni esterne (1804534)",
+    "localita": "Pian Camuno (BS) FRASSI via delle sorti,4",
+    "cliente": "1379 - AG CONSULENZA TRASPORTI EFFE B S.N.C. DI BIANCHINI E &C",
+    "indirizzo": "VIA FAEDE 3/A - ESINE, tel.0364360275"
+   },
+   {
+    "data": "02/12/2026",
+    "fascia": "P",
+    "funzionario": "SOCCI DANIELE",
+    "tipologia": "Patenti A/B/AM guide (1789165)",
+    "localita": "Brescia (BS) ABA MOTO 1 - Via Cacciamali, 12 (Piazzale Moto)",
+    "cliente": "0130 - AU CENTRALE",
+    "indirizzo": "VIA CANOSSI 10 - BOVEZZO, tel.0305107304"
+   },
+   {
+    "data": "02/12/2026",
+    "fascia": "P",
+    "funzionario": "VANTAGGIATO MAURIZIO (A)",
+    "tipologia": "Revisioni esterne (1806459)",
+    "localita": "Cazzago San Martino (BS) PADANA DIESEL srl Via A. Meucci, 28",
+    "cliente": "1399 - AG TREVISI",
+    "indirizzo": "P.ZZA CAVOUR 20/B - ROVATO, tel.0307722041"
+   },
+   {
+    "data": "02/12/2026",
+    "fascia": "MP",
+    "funzionario": "DI GREGORIO FABRIZIO (IA)",
+    "tipologia": "Revisioni esterne (1803851)",
+    "localita": "Montichiari (BS) Via Louis Blériot, (PRESSO CENTRO REVISIONI TVR)",
+    "cliente": "1169 - AG CP AUTO DI ROSSETTI GIORDANO",
+    "indirizzo": "VIA BRIXIA ZUST 19 - BRESCIA, tel.0303581580"
+   }
+  ]
+ }
+}
