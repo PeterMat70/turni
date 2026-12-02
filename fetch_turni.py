@@ -7,7 +7,7 @@ from bs4 import BeautifulSoup
 
 LISTA = "https://www.ilportaledellautomobilista.it/gms/turni/19"   # pagina "Turni operativi"
 UA = {"User-Agent": "Mozilla/5.0 (turni-app; uso personale)"}
-INCLUDI_ISPETTORI = False   # True = aggiunge anche gli ispettori autorizzati (PDF "IA-...")
+INCLUDI_ISPETTORI = True   # True = aggiunge anche gli ispettori autorizzati (PDF "IA-...")
 
 
 # ---------- lettura del testo dal PDF ----------
@@ -40,15 +40,19 @@ HDR_UMC = re.compile(
     r"Assegnazione turni"
     r"|Data:\s*dal\s*\d{2}/\d{2}/\d{4}\s*al\s*\d{2}/\d{2}/\d{4}"
     r"|data\s+fascia\s+oraria\s+funzionario\s+tipologia\s+localit\S*\s+cliente\s+indirizzo", re.I)
-REC_UMC = re.compile(r"(?=\b\d{2}/\d{2}/\d{4}\s+[MP]\.?\s)")
+REC_UMC = re.compile(r"(?=\b\d{2}/\d{2}/\d{4}\s+[MP]{1,2}\.?\s)")
 VIE = r"(?:Via|Viale|Piazza|Piazzale|Corso|Strada|Largo|Vicolo|Borgo|Contrada|Frazione|Localit[aà])"
 
 def parse_umc(testo):
-    t = re.sub(r"\s+", " ", HDR_UMC.sub(" ", testo)).strip()
+    t = HDR_UMC.sub(" ", testo)
+    t = re.sub(r"Pag(?:ina|\.)?\s*\d+\s*(?:di|/)\s*\d+", " ", t, flags=re.I)
+    t = re.sub(r"\s+", " ", t).strip()
     righe = []
     for rec in REC_UMC.split(t):
-        m = re.match(r"(\d{2}/\d{2}/\d{4})\s+([MP])\.?\s+(.*)$", rec.strip())
+        m = re.match(r"(\d{2}/\d{2}/\d{4})\s+([MP]{1,2})\.?\s+(.*)$", rec.strip())
         if not m:
+            if re.search(r"\d{2}/\d{2}/\d{4}", rec):
+                print("  ATTENZIONE, record non riconosciuto:", rec[:90])
             continue
         data, fascia, resto = m.groups()
         parole = resto.split(" ")
@@ -58,6 +62,7 @@ def parse_umc(testo):
         funz, resto = " ".join(parole[:i]), " ".join(parole[i:])
         m2 = re.match(r"(.*?\(\d{4,}\))\s*(.*)$", resto)
         if not funz or not m2:
+            print("  ATTENZIONE, riga scartata:", rec[:90])
             continue
         tip, resto = m2.groups()
         m3 = re.search(r"(?:^|\s)([A-Z0-9]{4}) - ", resto)
@@ -75,6 +80,9 @@ def parse_umc(testo):
         cliente = cliente.rstrip(" -").strip()
         righe.append({"data": data, "fascia": fascia, "funzionario": funz, "tipologia": tip,
                       "localita": loc, "cliente": cliente, "indirizzo": ind})
+    attese = len(re.findall(r"\b\d{2}/\d{2}/\d{4}\s+[MP]{1,2}\.?\s+[A-ZÀ-Ý]", t))
+    if attese != len(righe):
+        print("  ATTENZIONE: righe attese", attese, "- lette", len(righe))
     return righe
 
 
