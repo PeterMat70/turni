@@ -12,7 +12,7 @@ def main():
     s = requests.Session(); s.headers.update(UA)
     soup = BeautifulSoup(s.get(LISTA, timeout=30).text, "html.parser")
     giorni = {}
-    for a in soup.find_all("a", href=re.compile(r"dettaglioturno/23/\d+")):
+        for a in soup.find_all("a", href=re.compile(r"dettaglioturno/\d+/\d+")):
         data = a.get_text(strip=True)                     # es. 30/11/2026
         if not re.fullmatch(r"\d{2}/\d{2}/\d{4}", data):
             continue
