@@ -1,7 +1,7 @@
 name: Aggiorna turni
 on:
   schedule:
-    - cron: "0 4,10 * * *"      # ogni giorno alle 04:00 e 10:00 UTC
+    - cron: "*/30 * * * *"      # ogni 30 minuti
   workflow_dispatch: {}          # avvio manuale dal pulsante "Run workflow"
 permissions:
   contents: write
@@ -17,6 +17,6 @@ jobs:
       - run: python fetch_turni.py
       - name: Salva turni.json
         run: |
-          git config user.name "turni-bot"; git config user.email "bot@users.noreply.github.com"
+          git config user.name "turni-bot"; git config user.email "bot@://github.com"
           git add docs/turni.json
           git diff --staged --quiet || (git commit -m "Aggiorna turni" && git push)
