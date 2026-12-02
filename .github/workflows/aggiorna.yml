@@ -1,0 +1,22 @@
+name: Aggiorna turni
+on:
+  schedule:
+    - cron: "0 4,10 * * *"      # ogni giorno alle 04:00 e 10:00 UTC
+  workflow_dispatch: {}          # avvio manuale dal pulsante "Run workflow"
+permissions:
+  contents: write
+jobs:
+  aggiorna:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: sudo apt-get update && sudo apt-get install -y poppler-utils tesseract-ocr
+      - run: pip install requests beautifulsoup4 numpy pillow pytesseract
+      - run: python fetch_turni.py
+      - name: Salva turni.json
+        run: |
+          git config user.name "turni-bot"; git config user.email "bot@users.noreply.github.com"
+          git add docs/turni.json
+          git diff --staged --quiet || (git commit -m "Aggiorna turni" && git push)
