@@ -92,6 +92,7 @@ tbody tr:last-child td{border-bottom:0}
   var ORDER=["data","fascia","funzionario","tipologia","localita","cliente","indirizzo"];
   var ALIAS={data:"data",giorno:"data",fascia:"fascia",turno:"fascia",funzionario:"funzionario",cognome:"funzionario",nome:"funzionario",operatore:"funzionario",
     tipologia:"tipologia",tipo:"tipologia",localita:"localita",sede:"localita",luogo:"localita",cliente:"cliente",ente:"cliente",indirizzo:"indirizzo"};
+  var GIORNI=["Dom","Lun","Mar","Mer","Gio","Ven","Sab"];
   var rows=[], dates=[], current=null;
   var $=function(id){return document.getElementById(id)};
 
@@ -105,6 +106,11 @@ tbody tr:last-child td{border-bottom:0}
     return "";
   }
   function label(i){var p=i.split("-");return p[2]+"/"+p[1]+"/"+p[0]}
+  function labelWithDay(i){
+    var p=i.split("-");
+    var dt=new Date(+p[0],+p[1]-1,+p[2]);
+    return GIORNI[dt.getDay()]+" "+p[2]+"/"+p[1]+"/"+p[0];
+  }
   function dayISO(offset){var d=new Date();d.setDate(d.getDate()+offset);return d.getFullYear()+"-"+pad(d.getMonth()+1)+"-"+pad(d.getDate())}
 
   function toRow(r,fallbackDate){
@@ -145,9 +151,7 @@ tbody tr:last-child td{border-bottom:0}
     dates.forEach(function(d){
       var b=document.createElement("button"); b.type="button";
       b.setAttribute("aria-pressed",String(d===current));
-      var t=d===dayISO(0)?"Oggi":d===dayISO(1)?"Domani":label(d);
-      b.appendChild(document.createTextNode(t));
-      if(t==="Oggi"||t==="Domani"){var s=document.createElement("small");s.textContent=label(d).slice(0,5);b.appendChild(s)}
+      b.textContent=labelWithDay(d);
       b.onclick=function(){current=d;renderDays();render()};
       box.appendChild(b);
     });
