@@ -33,7 +33,7 @@ def ocr_cell(img, box):
     x0, y0, x1, y1 = box
     c = img.crop((x0 + 3, y0 + 3, x1 - 3, y1 - 3))
     c = c.resize((c.width * 2, c.height * 2), Image.LANCZOS)
-    t = pytesseract.image_to_string(c, lang="eng", config="--psm 6")
+    t = pytesseract.image_to_string(c, lang="ita", config="--psm 6")
     return " ".join(t.split())
 
 def parse(pdf):
