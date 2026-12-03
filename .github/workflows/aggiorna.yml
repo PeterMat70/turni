@@ -1,7 +1,7 @@
 name: Aggiorna turni
 on:
   schedule:
-    - cron: "07,03 * * * *"      # ogni 60 minuti
+    - cron: "07 * * * *"      # ogni 60 minuti
   workflow_dispatch: {}          # avvio manuale dal pulsante "Run workflow"
 permissions:
   contents: write
