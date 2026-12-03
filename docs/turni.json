@@ -1,26 +1,8 @@
 {
- "aggiornato": "2026-12-03T08:35+01:00",
+ "aggiornato": "2026-12-03T08:38+01:00",
  "fonte": "https://www.ilportaledellautomobilista.it/gms/turni/19",
  "giorni": {
   "03/12/2026": [
-   {
-    "data": "03/12/2026",
-    "fascia": "",
-    "funzionario": "Camurani Cristian",
-    "tipologia": "Ispettore autorizzato",
-    "localita": "San Giovanni in Persiceto (BO)",
-    "cliente": "Ac San Lazzaro",
-    "indirizzo": "Martini - Via Sabin , 37"
-   },
-   {
-    "data": "03/12/2026",
-    "fascia": "",
-    "funzionario": "Di Candia Gherard",
-    "tipologia": "Ispettore autorizzato",
-    "localita": "Sassuolo (MO)",
-    "cliente": "D-truck Ag Due Assi 1189",
-    "indirizzo": "Via Emilia Romagna, 54"
-   },
    {
     "data": "03/12/2026",
     "fascia": "M",
@@ -310,33 +292,6 @@
     "localita": "SAN LAZZARO DI SAVENA (BO) Via Emilia Levante 518 (c/o S.F.B.M.)",
     "cliente": "O026 - S.F.B.M.",
     "indirizzo": "Via Emilia Levante 518 - SAN LAZZARO DI SAVENA, tel.051 6255140"
-   },
-   {
-    "data": "04/12/2026",
-    "fascia": "",
-    "funzionario": "Giaretton Federico",
-    "tipologia": "Ispettore autorizzato",
-    "localita": "Malalbergo (BO)",
-    "cliente": "Agenzia Gianna",
-    "indirizzo": "Bonora - Via La Cascina , 14-A"
-   },
-   {
-    "data": "04/12/2026",
-    "fascia": "",
-    "funzionario": "Grillo Carmelo",
-    "tipologia": "Ispettore autorizzato",
-    "localita": "Modena (MO)",
-    "cliente": "T E T Srl Ag Il Triangolo 1079",
-    "indirizzo": "Via Monaco, 34"
-   },
-   {
-    "data": "04/12/2026",
-    "fascia": "",
-    "funzionario": "Guidolini Marco",
-    "tipologia": "Ispettore autorizzato",
-    "localita": "Sasso Marconi (BO)",
-    "cliente": "Aci Sasso Marconi",
-    "indirizzo": "Tuttogomme - Via Porrettana, 351-355"
    }
   ]
  }
