@@ -15,7 +15,7 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
-      - run: sudo apt-get update && sudo apt-get install -y poppler-utils tesseract-ocr
+      - run: sudo apt-get update && sudo apt-get install -y poppler-utils tesseract-ocr-ita
       - run: pip install requests beautifulsoup4 numpy pillow pytesseract pypdf
       - run: python fetch_turni.py
       - name: Salva turni.json
