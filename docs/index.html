@@ -36,7 +36,7 @@ h1{font-size:1.6rem; margin:0 0 2px; letter-spacing:-.01em}
 .days button[aria-pressed="true"]{background:var(--accent); border-color:var(--accent); color:var(--accent-ink); font-weight:600}
 .days small{opacity:.8; margin-left:6px}
 
-.filters{display:grid; grid-template-columns:1fr 1fr; gap:10px; margin-bottom:12px}
+.filters{display:grid; grid-template-columns:1fr; gap:10px; margin-bottom:12px}
 .filters label{display:block; font-size:.85rem; color:var(--muted); margin-bottom:4px}
 .filters input{
   width:100%; font:inherit; padding:11px 12px; border-radius:8px;
@@ -59,7 +59,6 @@ tbody tr:last-child td{border-bottom:0}
 .err{color:#b3261e; border-color:#b3261e}
 
 @media (max-width:720px){
-  .filters{grid-template-columns:1fr}
   table,thead,tbody,tr,td{display:block}
   table{background:none; border:0}
   thead{position:absolute; left:-9999px}
@@ -78,8 +77,7 @@ tbody tr:last-child td{border-bottom:0}
   <div class="days" id="days" role="group" aria-label="Giorno"></div>
 
   <div class="filters">
-    <div><label for="q-cognome">Cognome</label><input id="q-cognome" type="search" autocomplete="off" placeholder="Per esempio Rossi"></div>
-    <div><label for="q-loc">Località</label><input id="q-loc" type="search" autocomplete="off" placeholder="Per esempio Milano"></div>
+    <div><label for="q-funzionario">Funzionario</label><input id="q-funzionario" type="search" autocomplete="off" placeholder="Per esempio Rossi Mario"></div>
   </div>
 
   <div class="count" id="count" aria-live="polite"></div>
@@ -157,9 +155,9 @@ tbody tr:last-child td{border-bottom:0}
     });
   }
   function render(){
-    var qc=plain($("q-cognome").value.trim()), ql=plain($("q-loc").value.trim());
+    var qf=plain($("q-funzionario").value.trim());
     var res=rows.filter(function(r){
-      return r.iso===current && (!qc||plain(r.funzionario).indexOf(qc)>-1) && (!ql||plain(r.localita).indexOf(ql)>-1);
+      return r.iso===current && (!qf||plain(r.funzionario).indexOf(qf)>-1);
     }).sort(function(a,b){
       return (a.fascia>b.fascia?1:a.fascia<b.fascia?-1:0)||a.funzionario.localeCompare(b.funzionario,"it");
     });
@@ -167,7 +165,7 @@ tbody tr:last-child td{border-bottom:0}
     $("count").textContent=res.length+(res.length===1?" turno":" turni")+(current?" il "+label(current):"");
     if(!res.length){
       var e=document.createElement("div");e.className="empty";
-      e.textContent="Nessun turno trovato. Si può provare a cambiare giorno o a modificare i filtri.";
+      e.textContent="Nessun turno trovato. Si può provare a cambiare giorno o a modificare la ricerca.";
       out.appendChild(e);return;
     }
     var cols=COLS.filter(function(c){return res.some(function(r){return r[c[0]]})});
@@ -191,8 +189,7 @@ tbody tr:last-child td{border-bottom:0}
     table.appendChild(tb); out.appendChild(table);
   }
 
-  $("q-cognome").addEventListener("input",render);
-  $("q-loc").addEventListener("input",render);
+  $("q-funzionario").addEventListener("input",render);
 
   fetch("turni.json?v="+Date.now(),{cache:"no-store"})
     .then(function(r){if(!r.ok)throw new Error("HTTP "+r.status);return r.json()})
