@@ -1,43 +1,205 @@
 {
- "aggiornato": "2026-12-07T00:01+01:00",
+ "aggiornato": "2026-12-08T00:01+01:00",
  "fonte": "https://www.ilportaledellautomobilista.it/gms/turni/19",
  "giorni": {
-  "07/12/2026": [
+  "09/12/2026": [
    {
-    "data": "07/12/2026",
-    "fascia": "P",
-    "funzionario": "BRUNETTI ADAMO",
-    "tipologia": "Patenti B guide",
-    "localita": "CASTIGLIONE DEI PEPOLI (BO) VIA BOLOGNESE 78",
-    "cliente": "0758 - AUTOSCUOLA FLY",
-    "indirizzo": "VIA BOLOGNESE 78 - CASTIGLIONE DEI PEPOLI (BO), tel.53492098"
+    "data": "09/12/2026",
+    "fascia": "M",
+    "funzionario": "ACERBI MARCO",
+    "tipologia": "Patenti Teorie Informatizzate - Aula 01",
+    "localita": "BOLOGNA (BO) VIA DELL'INDUSTRIA 13/17 (Sede UMC Bologna)",
+    "cliente": "AUL1 - Aula 1 - MCTC Aula informatiz.",
+    "indirizzo": "Via Dell'Industria 13/17 - Bologna"
    },
    {
-    "data": "07/12/2026",
-    "fascia": "P",
-    "funzionario": "FALCO ATTILIO",
-    "tipologia": "Patenti A/B/AM guide",
-    "localita": "BOLOGNA (BO) VIA S. DONATO 135",
-    "cliente": "0091 - BASSINI 4",
-    "indirizzo": "VIA S. DONATO 135 - BOLOGNA, tel.051 /504842"
+    "data": "09/12/2026",
+    "fascia": "M",
+    "funzionario": "CONTESSA MAURO CIRO LUCA",
+    "tipologia": "Collaudi",
+    "localita": "BOLOGNA (BO) VIA DELL'INDUSTRIA 13/17 (Sede UMC Bologna)",
+    "cliente": "PI07 - Pista 7 - UMC Bologna",
+    "indirizzo": "Via Dell'Industria 13/17 - Bologna"
    },
    {
-    "data": "07/12/2026",
-    "fascia": "P",
-    "funzionario": "SCARMOZZINO GIUSEPPE",
-    "tipologia": "Patenti A/B/AM guide",
-    "localita": "VERGATO (BO) P.ZZA IV NOVEMBRE 3/B",
-    "cliente": "0847 - AUTOSCUOLA SASSO MARCONI 2 - Vergato P.ZA IV NOVEMBRE 3/B - Vergato, tel.0516740359",
+    "data": "09/12/2026",
+    "fascia": "M",
+    "funzionario": "DI MARI GIOACCHINO",
+    "tipologia": "(A) Revisioni mezzi pesanti",
+    "localita": "VALSAMOGGIA (BO) VIA ABITAZIONE N. 11 (c/o BONDIOLI & SOLA SRL)",
+    "cliente": "1264 - AGENZIA CRONOS DI COLANTONI GIULIANA LUGO 1/BC - BOLOGNA, tel.051/4187682",
     "indirizzo": ""
    },
    {
-    "data": "07/12/2026",
+    "data": "09/12/2026",
+    "fascia": "M",
+    "funzionario": "SCARMOZZINO PIERO",
+    "tipologia": "Revisioni",
+    "localita": "BOLOGNA (BO) VIA DELL'INDUSTRIA 13/17 (Sede UMC Bologna)",
+    "cliente": "PI09 - Pista 9 - UMC Bologna",
+    "indirizzo": "Via Dell'Industria 13/17 - Bologna"
+   },
+   {
+    "data": "09/12/2026",
+    "fascia": "M",
+    "funzionario": "SEPE SIMONETTA",
+    "tipologia": "Collaudi Bombole",
+    "localita": "SAN LAZZARO DI SAVENA (BO) Via Emilia Levante 518 (c/o S.F.B.M.)",
+    "cliente": "O026 - S.F.B.M.",
+    "indirizzo": "Via Emilia Levante 518 - SAN LAZZARO DI SAVENA, tel.051 6255140"
+   },
+   {
+    "data": "09/12/2026",
     "fascia": "P",
-    "funzionario": "VERARDI LUCIA",
+    "funzionario": "ACERBI MARCO",
+    "tipologia": "Patenti A/B/AM guide",
+    "localita": "San Giovanni in Persiceto (BO) CIRC. LIBERAZIONE 2",
+    "cliente": "0843 - AUTOSCUOLA SANGIO SRL Circonvallazione Liberazione, 2 - San Giovanni in Persiceto, tel.516810091",
+    "indirizzo": ""
+   },
+   {
+    "data": "09/12/2026",
+    "fascia": "P",
+    "funzionario": "BARTOLONE ADELINA",
+    "tipologia": "Patenti A/B/AM guide",
+    "localita": "IMOLA (BO) VIA NARDOZZI 15",
+    "cliente": "0040 - AUTOSCUOLA ASSIRELLI",
+    "indirizzo": "VIALE NARDOZZI N. 15 - IMOLA (BO), tel.54230520"
+   },
+   {
+    "data": "09/12/2026",
+    "fascia": "P",
+    "funzionario": "CASANOVA FAUSTO",
     "tipologia": "Patenti D/DE/CE/C/BE guide",
-    "localita": "Bologna (BO) VIA DELL'ARTIGIANO n.52",
-    "cliente": "X003 - CONSORZIO AUTOSCUOLE BOLOGNESI",
-    "indirizzo": "Via dell'artigiano n.52 - Bologna, tel.051513058"
+    "localita": "BOLOGNA (BO) VIA M.E.LEPIDO 18/2",
+    "cliente": "0803 - MATTEUZZI 1",
+    "indirizzo": "VIA MARCO EMILIO LEPIDO 18/2 - BOLOGNA, tel.051 401175"
+   },
+   {
+    "data": "09/12/2026",
+    "fascia": "P",
+    "funzionario": "CONTESSA MAURO CIRO LUCA",
+    "tipologia": "Revisioni esterne",
+    "localita": "MINERBIO (BO) VIA RONCHI VECCHIA 17 (c/o OFFICINA ARMAROLI S.R.L.)",
+    "cliente": "1254 - FEDAL SAS DI MACCAGNANI F P.ZZA DELLA PACE 5/B - MALALBERGO, tel.051 /871239",
+    "indirizzo": ""
+   },
+   {
+    "data": "09/12/2026",
+    "fascia": "P",
+    "funzionario": "DELL'ISOLA ANGELO",
+    "tipologia": "Patenti B guide",
+    "localita": "MINERBIO (BO) VIA GARIBALDI 88",
+    "cliente": "0819 - PATENTI BIGNAMI SRL",
+    "indirizzo": "VIA GARIBALDI 88 - MINERBIO, tel.051 878757"
+   },
+   {
+    "data": "09/12/2026",
+    "fascia": "P",
+    "funzionario": "DI MARI GIOACCHINO",
+    "tipologia": "(A) Revisioni esterne per Ingegneri",
+    "localita": "BOLOGNA (BO) VERIFICARE DEPOSITO SUL PORTALE (c/o TPER BOLOGNA - VARI DEPOSITI)",
+    "cliente": "O027 - TPER SEDE LEGALE",
+    "indirizzo": "VIA DEL SALICETO 3 - BOLOGNA, tel.051/350111"
+   },
+   {
+    "data": "09/12/2026",
+    "fascia": "P",
+    "funzionario": "FALCO ATTILIO",
+    "tipologia": "Revisioni mezzi pesanti",
+    "localita": "CASTEL SAN PIETRO TERME (BO) VIA CA' BIANCA N: 560 (c/o Off. Ghedauto)",
+    "cliente": "1191 - LUNA SRL",
+    "indirizzo": "VIA LARGA 37 - BOLOGNA, tel.051 535726"
+   },
+   {
+    "data": "09/12/2026",
+    "fascia": "P",
+    "funzionario": "FRANZONI LORENZO",
+    "tipologia": "Patenti A/B/AM guide",
+    "localita": "CASALECCHIO DI RENO (BO) VIA CARDUCCI 23-25",
+    "cliente": "9115 - SINERGY 2",
+    "indirizzo": "VIA CARDUCCI 23-25 - CASALECCHIO DI RENO, tel.051 /9911470"
+   },
+   {
+    "data": "09/12/2026",
+    "fascia": "P",
+    "funzionario": "GOLINELLI ANDREA",
+    "tipologia": "Patenti A/B/AM guide",
+    "localita": "BOLOGNA (BO) VIA CORTICELLA 51 B/C",
+    "cliente": "0827 - PAGNONI ARNALDO",
+    "indirizzo": "VIA CORTICELLA 51 B/C - BOLOGNA, tel.051 /355872"
+   },
+   {
+    "data": "09/12/2026",
+    "fascia": "P",
+    "funzionario": "LEVANTI ALESSANDRO MARCO",
+    "tipologia": "Patenti D/DE/CE/C/BE guide",
+    "localita": "CASALECCHIO DI RENO (BO) VIA CARDUCCI 23-25",
+    "cliente": "9115 - SINERGY 2",
+    "indirizzo": "VIA CARDUCCI 23-25 - CASALECCHIO DI RENO, tel.051 /9911470"
+   },
+   {
+    "data": "09/12/2026",
+    "fascia": "P",
+    "funzionario": "MANNO DONATELLA",
+    "tipologia": "Patenti A/B/AM guide",
+    "localita": "CASTEL MAGGIORE (BO) VIA GRAMSCI 104",
+    "cliente": "0044 - TUGNOLI 2",
+    "indirizzo": "VIA A. GRAMSCI 104 - CASTELMAGGIORE, tel.51712123"
+   },
+   {
+    "data": "09/12/2026",
+    "fascia": "P",
+    "funzionario": "MATALONE VINCENZO",
+    "tipologia": "Patenti A/B/AM guide",
+    "localita": "SAN LAZZARO DI SAVENA (BO) VIA EMILIA 138",
+    "cliente": "0811 - AUTOSCUOLA CASTENASO 101",
+    "indirizzo": "VIA EMILIA 138 - SAN LAZZARO DI SAVENA, tel.051 /4121222"
+   },
+   {
+    "data": "09/12/2026",
+    "fascia": "P",
+    "funzionario": "PALUMBO ANTONIO",
+    "tipologia": "Patenti A/B/AM guide",
+    "localita": "ZOLA PREDOSA (BO) VIA RISORGIMENTO 1/E",
+    "cliente": "0764 - LAVINO - ARS AUTOSCUOLE RIUNITE STARTER",
+    "indirizzo": "VIA DEGLI ALBERGATI, 1/E - ZOLA PREDOSA, tel.051/755612"
+   },
+   {
+    "data": "09/12/2026",
+    "fascia": "P",
+    "funzionario": "SACCO EMANUELE",
+    "tipologia": "Patenti B/AM/A1 guide",
+    "localita": "CALDERARA DI RENO (BO) VIA MATTEOTTI 4/C",
+    "cliente": "0804 - MATTEUZZI 2",
+    "indirizzo": "VIA MATTEOTTI 4/C - CALDERARA DI RENO, tel.051 401175"
+   },
+   {
+    "data": "09/12/2026",
+    "fascia": "P",
+    "funzionario": "STICCHI ANDREA",
+    "tipologia": "Patenti B/AM/A1 guide",
+    "localita": "BOLOGNA (BO) VIA BENEDETTO MARCELLO 8/D",
+    "cliente": "0063 - DRIVE SYSTEM",
+    "indirizzo": "VIA BENEDETTO MARCELLO 8/D - BOLOGNA, tel.051/476959"
+   },
+   {
+    "data": "09/12/2026",
+    "fascia": "P",
+    "funzionario": "ZANOTTI GIOVANNI",
+    "tipologia": "Patenti A/B/AM guide",
+    "localita": "BOLOGNA (BO) VIA DELLA BEVERARA 68/4",
+    "cliente": "0024 - AUTOSCUOLA LA BEVERARA DI MELCHIORRE A.",
+    "indirizzo": "via della Beverara 68/4 - Bologna, tel.0516345422"
+   },
+   {
+    "data": "09/12/2026",
+    "fascia": "P",
+    "funzionario": "ZOTTI FRANCESCO",
+    "tipologia": "(A) Revisioni mezzi pesanti",
+    "localita": "Malalbergo (BO) VIA LA CASCINA,14/A (c/o BONORA SRL)",
+    "cliente": "1337 - AG.GIANNA DI BIANCHI G.A.",
+    "indirizzo": "VIA MATTEOTTI 110- 112 - SAN PIETRO IN CASALE, tel.051 /817878"
    }
   ]
  }
