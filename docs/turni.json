@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-08T00:01+01:00",
+ "aggiornato": "2026-12-09T00:01+01:00",
  "fonte": "https://www.ilportaledellautomobilista.it/gms/turni/19",
  "giorni": {
   "09/12/2026": [
@@ -200,6 +200,134 @@
     "localita": "Malalbergo (BO) VIA LA CASCINA,14/A (c/o BONORA SRL)",
     "cliente": "1337 - AG.GIANNA DI BIANCHI G.A.",
     "indirizzo": "VIA MATTEOTTI 110- 112 - SAN PIETRO IN CASALE, tel.051 /817878"
+   }
+  ],
+  "10/12/2026": [
+   {
+    "data": "10/12/2026",
+    "fascia": "M",
+    "funzionario": "FALCO ATTILIO",
+    "tipologia": "Revisioni",
+    "localita": "BOLOGNA (BO) VIA DELL'INDUSTRIA 13/17 (Sede UMC Bologna)",
+    "cliente": "PI09 - Pista 9 - UMC Bologna",
+    "indirizzo": "Via Dell'Industria 13/17 - Bologna"
+   },
+   {
+    "data": "10/12/2026",
+    "fascia": "M",
+    "funzionario": "GRIMALDI GIOVANNI",
+    "tipologia": "Revisioni per Ingegneri",
+    "localita": "BOLOGNA (BO) VIA DELL'INDUSTRIA 13/17 (Sede UMC Bologna)",
+    "cliente": "PI05 - Pista 5 - UMC Bologna",
+    "indirizzo": "Via Dell'Industria 13 - 17 - Bologna, tel.0516046111"
+   },
+   {
+    "data": "10/12/2026",
+    "fascia": "M",
+    "funzionario": "ROSSI ALESSANDRA",
+    "tipologia": "Patenti Teorie Informatizzate - Aula 01",
+    "localita": "BOLOGNA (BO) VIA DELL'INDUSTRIA 13/17 (Sede UMC Bologna)",
+    "cliente": "AUL1 - Aula 1 - MCTC Aula informatiz.",
+    "indirizzo": "Via Dell'Industria 13/17 - Bologna"
+   },
+   {
+    "data": "10/12/2026",
+    "fascia": "M",
+    "funzionario": "ZANOTTI GIOVANNI",
+    "tipologia": "Revisioni mezzi pesanti",
+    "localita": "SAN GIOVANNI IN PERSICETO (BO) VIA SABIN 37 (c/o OFFICINE MARTINI SRL)",
+    "cliente": "1156 - AG.CENTRALE S.LAZZARO",
+    "indirizzo": "VIA EMILIA 48 - SAN LAZZARO DI SAVENA, tel.051 /460326"
+   },
+   {
+    "data": "10/12/2026",
+    "fascia": "P",
+    "funzionario": "CONTESSA MAURO CIRO LUCA",
+    "tipologia": "Revisioni e collaudi veicoli",
+    "localita": "Castel San Pietro Terme (BO) VIA EMILIA PONENTE 370 (c/o BRUSA OLEODINAMICA SRLS)",
+    "cliente": "1211 - B&B SAS BRUSA A BUSATTA R",
+    "indirizzo": "VIA CAVOUR 42 - CASTEL SAN PIETRO TERME, tel.051 /941369"
+   },
+   {
+    "data": "10/12/2026",
+    "fascia": "P",
+    "funzionario": "DELL'ISOLA ANGELO",
+    "tipologia": "Patenti B guide",
+    "localita": "MEDICINA (BO) VIA SAFFI AURELIO 190/192 .",
+    "cliente": "0808 - MASI 2 DI MASI RITA",
+    "indirizzo": "VIA SAFFI 190192 - MEDICINA, tel.051 /851900"
+   },
+   {
+    "data": "10/12/2026",
+    "fascia": "P",
+    "funzionario": "FALCO ATTILIO",
+    "tipologia": "Revisioni mezzi pesanti",
+    "localita": "Bologna (BO) Via del Fonditore, 11 (c/o BRT SPA offi. aut. EUROBICAR SRL)",
+    "cliente": "1058 - SANTINI VALERIA- ACI DELEGAZIONE BUDRIO",
+    "indirizzo": "VIA L. COCCHI , 9 - BUDRIO, tel.51801481"
+   },
+   {
+    "data": "10/12/2026",
+    "fascia": "P",
+    "funzionario": "PALUMBO ANTONIO",
+    "tipologia": "Patenti A/B/AM guide",
+    "localita": "IMOLA (BO) VIA CAMPANELLA 25/A",
+    "cliente": "0078 - MA.BO. (4) Imola",
+    "indirizzo": "VIA TOMMASO CAMPANELLA, 25/A - IMOLA, tel.54229138"
+   },
+   {
+    "data": "10/12/2026",
+    "fascia": "P",
+    "funzionario": "PIZZOLO ANTONINO",
+    "tipologia": "Revisioni esterne per Ingegneri",
+    "localita": "SAN GIOVANNI IN PERSICETO (BO) VIA SABIN 37 (c/o OFFICINE MARTINI SRL)",
+    "cliente": "1264 - AGENZIA CRONOS DI COLANTONI GIULIANA LUGO 1/BC - BOLOGNA, tel.051/4187682",
+    "indirizzo": ""
+   },
+   {
+    "data": "10/12/2026",
+    "fascia": "P",
+    "funzionario": "POGGI GIULIA",
+    "tipologia": "Patenti A/B/AM guide",
+    "localita": "CASTEL MAGGIORE (BO) VIA GRAMSCI 104",
+    "cliente": "0044 - TUGNOLI 2",
+    "indirizzo": "VIA A. GRAMSCI 104 - CASTELMAGGIORE, tel.51712123"
+   },
+   {
+    "data": "10/12/2026",
+    "fascia": "P",
+    "funzionario": "RIGHETTI MARINELLA",
+    "tipologia": "Patenti A/B/AM guide",
+    "localita": "MALALBERGO (BO) P.ZZA XXV APRILE 14/B",
+    "cliente": "9107 - AUTOSCUOLA ALTEDO",
+    "indirizzo": "PIAZZA 25 APRILE 14/B - MALALBERGO, tel.051 870884"
+   },
+   {
+    "data": "10/12/2026",
+    "fascia": "P",
+    "funzionario": "SACCO EMANUELE",
+    "tipologia": "Patenti B/AM/A1 guide",
+    "localita": "IMOLA (BO) VIALE RIVALTA 11",
+    "cliente": "0016 - CO D.A.I.",
+    "indirizzo": "VIALE RIVALTA, 11 - IMOLA, tel.0542-24150"
+   },
+   {
+    "data": "10/12/2026",
+    "fascia": "P",
+    "funzionario": "SCARMOZZINO PIERO",
+    "tipologia": "Revisioni mezzi pesanti",
+    "localita": "SAN GIOVANNI IN PERSICETO (BO) VIA SABIN 37 (c/o OFFICINE MARTINI SRL)",
+    "cliente": "1156 - AG.CENTRALE S.LAZZARO",
+    "indirizzo": "VIA EMILIA 48 - SAN LAZZARO DI SAVENA, tel.051 /460326"
+   },
+   {
+    "data": "10/12/2026",
+    "fascia": "MP",
+    "funzionario": "IACOMINO MARCO LUIGI",
+    "tipologia": "Collaudi Bombole",
+    "localita": "SAN LAZZARO DI SAVENA (BO) Via Emilia Levante 518 (c/o S.F.B.M.)",
+    "cliente": "O026 - S.F.B.M.",
+    "indirizzo": "Via Emilia Levante 518 - SAN LAZZARO DI SAVENA, tel.051 6255140"
    }
   ]
  }
