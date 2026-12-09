@@ -189,6 +189,33 @@ def scegli_allegato(links):
     return lista[0]
 
 
+def scarica_giorno(s, data_str, urls, giorni):
+    """Scarica e legge i PDF associati a una singola data. Restituisce il numero di PDF trovati."""
+    trovati = 0
+    for url in urls:
+        det = BeautifulSoup(s.get(url, timeout=30).text, "html.parser")
+        scelto = scegli_allegato(det.find_all("a", string=re.compile("Scarica", re.I)))
+        if not scelto:
+            print(data_str, "- nessun PDF allegato")
+            continue
+        tutti = [nome_allegato(x) for x in det.find_all("a", string=re.compile("Scarica", re.I))]
+        print(data_str, "- allegati:", ", ".join(dict.fromkeys(tutti)), "-> scelto:", scelto[0])
+        link = scelto[1]
+        trovati += 1
+        pdf = s.get(urljoin(url, link["href"]), timeout=60)
+        with tempfile.NamedTemporaryFile(suffix=".pdf", delete=False) as f:
+            f.write(pdf.content)
+        righe = leggi_pdf(f.name)
+        os.unlink(f.name)
+        print(data_str, "-", len(righe), "righe")
+        if righe:
+            lista = giorni.setdefault(data_str, [])
+            for r in righe:
+                if r not in lista:
+                    lista.append(r)
+    return trovati
+
+
 def main():
     adesso = datetime.datetime.now(ZoneInfo("Europe/Rome"))
     oggi = adesso.date()
@@ -201,39 +228,45 @@ def main():
         offsets = (-1, 0, 1)     # Domenica: Sab, (Dom), Lun
     else:
         offsets = (0, 1)         # Lun-Gio: giorno corrente e successivo
-    richiesti = {(oggi + datetime.timedelta(days=d)).strftime("%d/%m/%Y") for d in offsets}
-    print("Giorni cercati:", ", ".join(sorted(richiesti)))
+
+    richiesti_dates = {oggi + datetime.timedelta(days=d) for d in offsets}
+    ultimo = max(richiesti_dates)
+    print("Giorni cercati (base):", ", ".join(d.strftime("%d/%m/%Y") for d in sorted(richiesti_dates)))
 
     s = requests.Session()
     s.headers.update(UA)
     soup = BeautifulSoup(s.get(LISTA, timeout=30).text, "html.parser")
-    giorni, visti, pdf_trovati = {}, set(), 0
+
+    # Raccoglie tutte le date disponibili sul portale
+    disponibili = {}
     for a in soup.find_all("a", href=re.compile(r"dettaglioturno/\d+/\d+")):
-        data = a.get_text(strip=True)                      # es. 03/12/2026
+        data_str = a.get_text(strip=True)
+        try:
+            d_obj = datetime.datetime.strptime(data_str, "%d/%m/%Y").date()
+        except ValueError:
+            continue
         url = urljoin(LISTA, a["href"])
-        if data not in richiesti or url in visti:
-            continue
-        visti.add(url)
-        det = BeautifulSoup(s.get(url, timeout=30).text, "html.parser")
-        scelto = scegli_allegato(det.find_all("a", string=re.compile("Scarica", re.I)))
-        if not scelto:
-            print(data, "- nessun PDF allegato")
-            continue
-        tutti = [nome_allegato(x) for x in det.find_all("a", string=re.compile("Scarica", re.I))]
-        print(data, "- allegati:", ", ".join(dict.fromkeys(tutti)), "-> scelto:", scelto[0])
-        link = scelto[1]
-        pdf_trovati += 1
-        pdf = s.get(urljoin(url, link["href"]), timeout=60)
-        with tempfile.NamedTemporaryFile(suffix=".pdf", delete=False) as f:
-            f.write(pdf.content)
-        righe = leggi_pdf(f.name)
-        os.unlink(f.name)
-        print(data, "-", len(righe), "righe")
-        if righe:
-            lista = giorni.setdefault(data, [])
-            for r in righe:
-                if r not in lista:
-                    lista.append(r)
+        disponibili.setdefault(d_obj, [])
+        if url not in disponibili[d_obj]:
+            disponibili[d_obj].append(url)
+
+    giorni, pdf_trovati = {}, 0
+    for d_obj in sorted(richiesti_dates):
+        if d_obj in disponibili:
+            pdf_trovati += scarica_giorno(s, d_obj.strftime("%d/%m/%Y"), disponibili[d_obj], giorni)
+
+    # Se l'ultimo giorno atteso manca (es. festivita' infrasettimanale o lunedi' festivo),
+    # cerca la prima giornata utile successiva pubblicata sul portale
+    if ultimo.strftime("%d/%m/%Y") not in giorni:
+        for d_next in sorted(d for d in disponibili if d > ultimo):
+            data_next = d_next.strftime("%d/%m/%Y")
+            print("Giorno successivo mancante: provo prima data utile", data_next)
+            pdf_trovati += scarica_giorno(s, data_next, disponibili[d_next], giorni)
+            if data_next in giorni:
+                richiesti_dates.add(d_next)
+                break
+
+    richiesti = {d.strftime("%d/%m/%Y") for d in richiesti_dates}
 
     if not any(giorni.values()):
         if pdf_trovati == 0:
