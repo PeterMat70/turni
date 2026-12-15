@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-15T09:01+01:00",
+ "aggiornato": "2026-12-15T12:01+01:00",
  "fonte": "https://www.ilportaledellautomobilista.it/gms/turni/19",
  "giorni": {
   "15/12/2026": [
@@ -197,6 +197,15 @@
    {
     "data": "16/12/2026",
     "fascia": "P",
+    "funzionario": "CICCHIELLO ANNA RITA",
+    "tipologia": "Patenti A/B/AM guide",
+    "localita": "Valsamoggia (BO) Via Circonvallazione Nord, 102",
+    "cliente": "0855 - SINERGY BAZZANO",
+    "indirizzo": "VIA CIRCONVALLAZIONE NORD 102 - Valsamoggia, tel.051832838"
+   },
+   {
+    "data": "16/12/2026",
+    "fascia": "P",
     "funzionario": "CONTESSA MAURO CIRO LUCA",
     "tipologia": "Revisioni mezzi pesanti",
     "localita": "CASTEL SAN PIETRO TERME (BO) VIA CA' BIANCA N: 560 (c/o Off. Ghedauto)",
@@ -233,15 +242,6 @@
    {
     "data": "16/12/2026",
     "fascia": "P",
-    "funzionario": "GOLINELLI ANDREA",
-    "tipologia": "Patenti A/B/AM guide",
-    "localita": "Valsamoggia (BO) Via Circonvallazione Nord, 102",
-    "cliente": "0855 - SINERGY BAZZANO",
-    "indirizzo": "VIA CIRCONVALLAZIONE NORD 102 - Valsamoggia, tel.051832838"
-   },
-   {
-    "data": "16/12/2026",
-    "fascia": "P",
     "funzionario": "MANNO DONATELLA",
     "tipologia": "Patenti A/B/AM guide",
     "localita": "CASALECCHIO DI RENO (BO) VIA GALLERIA RONZANI 7",
@@ -269,6 +269,15 @@
    {
     "data": "16/12/2026",
     "fascia": "P",
+    "funzionario": "RIGHETTI MARINELLA",
+    "tipologia": "Patenti B/AM/A1 guide",
+    "localita": "CASTEL MAGGIORE (BO) VIA GRAMSCI 104",
+    "cliente": "0044 - TUGNOLI 2",
+    "indirizzo": "VIA A. GRAMSCI 104 - CASTELMAGGIORE, tel.51712123"
+   },
+   {
+    "data": "16/12/2026",
+    "fascia": "P",
     "funzionario": "ROSATELLI MARTINA",
     "tipologia": "Patenti B guide",
     "localita": "VALSAMOGGIA (BO) VIALE COSTITUZIONE MONTEVEGLIO 4/1",
@@ -292,15 +301,6 @@
     "localita": "Alto Reno Terme (BO) Porretta Terme - VIA LUNGORENO 15/17",
     "cliente": "0806 - IL PUNTO DI ZACCANTI F",
     "indirizzo": "VIA LUNGORENO 15-17 - PORRETTA TERME, tel.0534/22743"
-   },
-   {
-    "data": "16/12/2026",
-    "fascia": "P",
-    "funzionario": "STICCHI ANDREA",
-    "tipologia": "Patenti B/AM/A1 guide",
-    "localita": "CASTEL MAGGIORE (BO) VIA GRAMSCI 104",
-    "cliente": "0044 - TUGNOLI 2",
-    "indirizzo": "VIA A. GRAMSCI 104 - CASTELMAGGIORE, tel.51712123"
    },
    {
     "data": "16/12/2026",
