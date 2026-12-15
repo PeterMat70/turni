@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-15T00:01+01:00",
+ "aggiornato": "2026-12-15T09:01+01:00",
  "fonte": "https://www.ilportaledellautomobilista.it/gms/turni/19",
  "giorni": {
   "15/12/2026": [
@@ -15,20 +15,20 @@
    {
     "data": "15/12/2026",
     "fascia": "M",
-    "funzionario": "CASANOVA FAUSTO",
-    "tipologia": "Revisioni per Ingegneri",
-    "localita": "BOLOGNA (BO) VIA DELL'INDUSTRIA 13/17 (Sede UMC Bologna)",
-    "cliente": "PI05 - Pista 5 - UMC Bologna",
-    "indirizzo": "Via Dell'Industria 13 - 17 - Bologna, tel.0516046111"
-   },
-   {
-    "data": "15/12/2026",
-    "fascia": "M",
     "funzionario": "FALCO ATTILIO",
     "tipologia": "Collaudi",
     "localita": "BOLOGNA (BO) VIA DELL'INDUSTRIA 13/17 (Sede UMC Bologna)",
     "cliente": "PI07 - Pista 7 - UMC Bologna",
     "indirizzo": "Via Dell'Industria 13/17 - Bologna"
+   },
+   {
+    "data": "15/12/2026",
+    "fascia": "M",
+    "funzionario": "PIZZOLO ANTONINO",
+    "tipologia": "Revisioni per Ingegneri",
+    "localita": "BOLOGNA (BO) VIA DELL'INDUSTRIA 13/17 (Sede UMC Bologna)",
+    "cliente": "PI05 - Pista 5 - UMC Bologna",
+    "indirizzo": "Via Dell'Industria 13 - 17 - Bologna, tel.0516046111"
    },
    {
     "data": "15/12/2026",
