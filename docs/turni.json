@@ -1,207 +1,7 @@
 {
- "aggiornato": "2026-12-16T12:01+01:00",
+ "aggiornato": "2026-12-17T00:01+01:00",
  "fonte": "https://www.ilportaledellautomobilista.it/gms/turni/19",
  "giorni": {
-  "16/12/2026": [
-   {
-    "data": "16/12/2026",
-    "fascia": "M",
-    "funzionario": "PIZZOLO ANTONINO",
-    "tipologia": "Esame CAP",
-    "localita": "BOLOGNA (BO) VIA DELL'INDUSTRIA 13/17 (Sede UMC Bologna)",
-    "cliente": "AUL5 - Aula 5 - MCTC - Palazzina operativa",
-    "indirizzo": "Via Dell'Industria 13/17 - Bologna, tel.0516046111"
-   },
-   {
-    "data": "16/12/2026",
-    "fascia": "M",
-    "funzionario": "ROSSI ALESSANDRA",
-    "tipologia": "Patenti Teorie Informatizzate - Aula 01",
-    "localita": "BOLOGNA (BO) VIA DELL'INDUSTRIA 13/17 (Sede UMC Bologna)",
-    "cliente": "AUL1 - Aula 1 - MCTC Aula informatiz.",
-    "indirizzo": "Via Dell'Industria 13/17 - Bologna"
-   },
-   {
-    "data": "16/12/2026",
-    "fascia": "M",
-    "funzionario": "SCARMOZZINO GIUSEPPE",
-    "tipologia": "Revisioni",
-    "localita": "BOLOGNA (BO) VIA DELL'INDUSTRIA 13/17 (Sede UMC Bologna)",
-    "cliente": "PI09 - Pista 9 - UMC Bologna",
-    "indirizzo": "Via Dell'Industria 13/17 - Bologna"
-   },
-   {
-    "data": "16/12/2026",
-    "fascia": "M",
-    "funzionario": "SCARMOZZINO PIERO",
-    "tipologia": "Revisioni",
-    "localita": "BOLOGNA (BO) VIA DELL'INDUSTRIA 13/17 (Sede UMC Bologna)",
-    "cliente": "PI07 - Pista 7 - UMC Bologna",
-    "indirizzo": "Via Dell'Industria 13/17 - Bologna"
-   },
-   {
-    "data": "16/12/2026",
-    "fascia": "M",
-    "funzionario": "SEPE SIMONETTA",
-    "tipologia": "Collaudi Bombole",
-    "localita": "SAN LAZZARO DI SAVENA (BO) Via Emilia Levante 518 (c/o S.F.B.M.)",
-    "cliente": "O026 - S.F.B.M.",
-    "indirizzo": "Via Emilia Levante 518 - SAN LAZZARO DI SAVENA, tel.051 6255140"
-   },
-   {
-    "data": "16/12/2026",
-    "fascia": "P",
-    "funzionario": "ACERBI MARCO",
-    "tipologia": "Patenti A/B/AM guide",
-    "localita": "SASSO MARCONI (BO) VIA KENNEDY 4",
-    "cliente": "0838 - AUTOSCUOLA SASSO MARCONI",
-    "indirizzo": "VIA KENNEDY 4 - SASSO MARCONI, tel.051 /841319"
-   },
-   {
-    "data": "16/12/2026",
-    "fascia": "P",
-    "funzionario": "BARTOLONE ADELINA",
-    "tipologia": "Patenti A/B/AM guide",
-    "localita": "BOLOGNA (BO) VIA EMILIA PONENTE 100",
-    "cliente": "9110 - SANTA VIOLA SRL",
-    "indirizzo": "VIA EMILIA PONENTE 100 - BOLOGNA, tel.051 /384785"
-   },
-   {
-    "data": "16/12/2026",
-    "fascia": "P",
-    "funzionario": "CICCHIELLO ANNA RITA",
-    "tipologia": "Patenti A/B/AM guide",
-    "localita": "Valsamoggia (BO) Via Circonvallazione Nord, 102",
-    "cliente": "0855 - SINERGY BAZZANO",
-    "indirizzo": "VIA CIRCONVALLAZIONE NORD 102 - Valsamoggia, tel.051832838"
-   },
-   {
-    "data": "16/12/2026",
-    "fascia": "P",
-    "funzionario": "CONTESSA MAURO CIRO LUCA",
-    "tipologia": "Revisioni mezzi pesanti",
-    "localita": "CASTEL SAN PIETRO TERME (BO) VIA CA' BIANCA N: 560 (c/o Off. Ghedauto)",
-    "cliente": "1264 - AGENZIA CRONOS DI COLANTONI GIULIANA LUGO 1/BC - BOLOGNA, tel.051/4187682",
-    "indirizzo": ""
-   },
-   {
-    "data": "16/12/2026",
-    "fascia": "P",
-    "funzionario": "DELL'ISOLA ANGELO",
-    "tipologia": "Patenti B guide",
-    "localita": "SAN LAZZARO DI SAVENA (BO) VIA CASELLE 4/D/E",
-    "cliente": "0073 - AUTOSCUOLA MINGHETTI",
-    "indirizzo": "VIA CASELLE 4/D/E - SAN LAZZARO DI SAVENA, tel.051-460036"
-   },
-   {
-    "data": "16/12/2026",
-    "fascia": "P",
-    "funzionario": "FALCO ATTILIO",
-    "tipologia": "Patenti A/B/AM guide",
-    "localita": "CALDERARA DI RENO (BO) VIA MATTEOTTI 4/C",
-    "cliente": "0804 - MATTEUZZI 2",
-    "indirizzo": "VIA MATTEOTTI 4/C - CALDERARA DI RENO, tel.051 401175"
-   },
-   {
-    "data": "16/12/2026",
-    "fascia": "P",
-    "funzionario": "FRANZONI LORENZO",
-    "tipologia": "Patenti A/B/AM guide",
-    "localita": "BOLOGNA (BO) VIA FIORAVANTI 86/A",
-    "cliente": "0785 - AUTOSCUOLA ASSO S.R.L",
-    "indirizzo": "VIA ARISTOTILE FIORAVANTI - BOLOGNA, tel.051377211"
-   },
-   {
-    "data": "16/12/2026",
-    "fascia": "P",
-    "funzionario": "MATALONE VINCENZO",
-    "tipologia": "Patenti A/B/AM guide",
-    "localita": "BUDRIO (BO) VIA ZANARDI 4",
-    "cliente": "9113 - AUTOSCUOLA ZANBAR",
-    "indirizzo": "VIA ZANARDI, 4 - BUDRIO - BO -, tel.51802947"
-   },
-   {
-    "data": "16/12/2026",
-    "fascia": "P",
-    "funzionario": "PALUMBO ANTONIO",
-    "tipologia": "Patenti A/B/AM guide",
-    "localita": "BOLOGNA (BO) VIA BENEDETTO MARCELLO 8/D",
-    "cliente": "0063 - DRIVE SYSTEM",
-    "indirizzo": "VIA BENEDETTO MARCELLO 8/D - BOLOGNA, tel.051/476959"
-   },
-   {
-    "data": "16/12/2026",
-    "fascia": "P",
-    "funzionario": "RIGHETTI MARINELLA",
-    "tipologia": "Patenti B/AM/A1 guide",
-    "localita": "CASTEL MAGGIORE (BO) VIA GRAMSCI 104",
-    "cliente": "0044 - TUGNOLI 2",
-    "indirizzo": "VIA A. GRAMSCI 104 - CASTELMAGGIORE, tel.51712123"
-   },
-   {
-    "data": "16/12/2026",
-    "fascia": "P",
-    "funzionario": "ROSATELLI MARTINA",
-    "tipologia": "Patenti B guide",
-    "localita": "VALSAMOGGIA (BO) VIALE COSTITUZIONE MONTEVEGLIO 4/1",
-    "cliente": "0833 - AUTOSCUOLA EASY DRIVE",
-    "indirizzo": "VIALE DELLA COSTITUZIONE 4/1 - VALSAMOGGIA, tel.051/0953778"
-   },
-   {
-    "data": "16/12/2026",
-    "fascia": "P",
-    "funzionario": "SACCO EMANUELE",
-    "tipologia": "Patenti B/AM/A1 guide",
-    "localita": "BOLOGNA (BO) VIA SANT'ISAIA 6 C-D",
-    "cliente": "0839 - LETSDRIVE SANT'ISAIA",
-    "indirizzo": "VIA SANT'ISAIA 6 C-D - BOLOGNA, tel.051 /332653"
-   },
-   {
-    "data": "16/12/2026",
-    "fascia": "P",
-    "funzionario": "SCARMOZZINO GIUSEPPE",
-    "tipologia": "Patenti A/B/AM guide",
-    "localita": "Alto Reno Terme (BO) Porretta Terme - VIA LUNGORENO 15/17",
-    "cliente": "0806 - IL PUNTO DI ZACCANTI F",
-    "indirizzo": "VIA LUNGORENO 15-17 - PORRETTA TERME, tel.0534/22743"
-   },
-   {
-    "data": "16/12/2026",
-    "fascia": "P",
-    "funzionario": "SCARMOZZINO PIERO",
-    "tipologia": "Patenti A/B/AM guide",
-    "localita": "CASALECCHIO DI RENO (BO) VIA GALLERIA RONZANI 7",
-    "cliente": "9112 - BOSCHI PROGRAMMA 3",
-    "indirizzo": "VIA RONZANI 7 - CASALECCHIO DI RENO (BO), tel.51571343"
-   },
-   {
-    "data": "16/12/2026",
-    "fascia": "P",
-    "funzionario": "VERARDI LUCIA",
-    "tipologia": "Patenti D/DE/CE/C/BE guide",
-    "localita": "MINERBIO (BO) VIA GARIBALDI 88",
-    "cliente": "X001 - CONSORZIO PATENTI BIGNAMI",
-    "indirizzo": "VIA CAVOUR 68 - MINERBIO, tel.051 /878757"
-   },
-   {
-    "data": "16/12/2026",
-    "fascia": "P",
-    "funzionario": "ZANOTTI GIOVANNI",
-    "tipologia": "Patenti A/B/AM guide",
-    "localita": "Bologna (BO) PIAZZA AZZARITA 4/H",
-    "cliente": "0736 - AUTOSCUOLA BOLOGNA P.ZZA AZZARITA 4/H - BOLOGNA, tel.051 /557207",
-    "indirizzo": ""
-   },
-   {
-    "data": "16/12/2026",
-    "fascia": "P",
-    "funzionario": "ZOTTI FRANCESCO",
-    "tipologia": "(A) Revisioni mezzi pesanti",
-    "localita": "SAN GIOVANNI IN PERSICETO (BO) VIA SABIN 37 (c/o OFFICINE MARTINI SRL)",
-    "cliente": "1156 - AG.CENTRALE S.LAZZARO",
-    "indirizzo": "VIA EMILIA 48 - SAN LAZZARO DI SAVENA, tel.051 /460326"
-   }
-  ],
   "17/12/2026": [
    {
     "data": "17/12/2026",
@@ -342,6 +142,152 @@
     "data": "17/12/2026",
     "fascia": "MP",
     "funzionario": "MATTU PIERLUIGI",
+    "tipologia": "Collaudi Bombole",
+    "localita": "SAN LAZZARO DI SAVENA (BO) Via Emilia Levante 518 (c/o S.F.B.M.)",
+    "cliente": "O026 - S.F.B.M.",
+    "indirizzo": "Via Emilia Levante 518 - SAN LAZZARO DI SAVENA, tel.051 6255140"
+   }
+  ],
+  "18/12/2026": [
+   {
+    "data": "18/12/2026",
+    "fascia": "M",
+    "funzionario": "FALCO ATTILIO",
+    "tipologia": "Revisioni",
+    "localita": "BOLOGNA (BO) VIA DELL'INDUSTRIA 13/17 (Sede UMC Bologna)",
+    "cliente": "PI09 - Pista 9 - UMC Bologna",
+    "indirizzo": "Via Dell'Industria 13/17 - Bologna"
+   },
+   {
+    "data": "18/12/2026",
+    "fascia": "M",
+    "funzionario": "PIZZOLO ANTONINO",
+    "tipologia": "Patenti D/DE/CE/C/BE guide",
+    "localita": "Bologna (BO) VIA DELL'ARTIGIANO n.52",
+    "cliente": "X003 - CONSORZIO AUTOSCUOLE BOLOGNESI",
+    "indirizzo": "Via dell'artigiano n.52 - Bologna, tel.051513058"
+   },
+   {
+    "data": "18/12/2026",
+    "fascia": "M",
+    "funzionario": "SCARMOZZINO PIERO",
+    "tipologia": "Revisioni mezzi pesanti",
+    "localita": "CASTEL SAN PIETRO TERME (BO) VIA CA' BIANCA N: 560 (c/o Off. Ghedauto)",
+    "cliente": "1264 - AGENZIA CRONOS DI COLANTONI GIULIANA LUGO 1/BC - BOLOGNA, tel.051/4187682",
+    "indirizzo": ""
+   },
+   {
+    "data": "18/12/2026",
+    "fascia": "M",
+    "funzionario": "STICCHI ANDREA",
+    "tipologia": "Patenti Teorie Informatizzate - Aula 01",
+    "localita": "BOLOGNA (BO) VIA DELL'INDUSTRIA 13/17 (Sede UMC Bologna)",
+    "cliente": "AUL1 - Aula 1 - MCTC Aula informatiz.",
+    "indirizzo": "Via Dell'Industria 13/17 - Bologna"
+   },
+   {
+    "data": "18/12/2026",
+    "fascia": "M",
+    "funzionario": "ZANOTTI GIOVANNI",
+    "tipologia": "Collaudi",
+    "localita": "BOLOGNA (BO) VIA DELL'INDUSTRIA 13/17 (Sede UMC Bologna)",
+    "cliente": "PI07 - Pista 7 - UMC Bologna",
+    "indirizzo": "Via Dell'Industria 13/17 - Bologna"
+   },
+   {
+    "data": "18/12/2026",
+    "fascia": "P",
+    "funzionario": "BRUNETTI ADAMO",
+    "tipologia": "Patenti A/B/AM guide",
+    "localita": "CASTEL MAGGIORE (BO) VIA GRAMSCI 104",
+    "cliente": "0044 - TUGNOLI 2",
+    "indirizzo": "VIA A. GRAMSCI 104 - CASTELMAGGIORE, tel.51712123"
+   },
+   {
+    "data": "18/12/2026",
+    "fascia": "P",
+    "funzionario": "CONTESSA MAURO CIRO LUCA",
+    "tipologia": "Revisioni esterne",
+    "localita": "Gaggio Montano (BO) Via Crociale, 74-75-76 (c/o LENZI GIORGIO)",
+    "cliente": "1295 - ACI VERGATO",
+    "indirizzo": "VIA ALDO MORO 7/D - VERGATO, tel.051910587"
+   },
+   {
+    "data": "18/12/2026",
+    "fascia": "P",
+    "funzionario": "FALCO ATTILIO",
+    "tipologia": "Collaudi CNG4",
+    "localita": "CASTENASO (BO) VIA TOSARELLI 286 (c/o Centro rev. auto Bologna 2)",
+    "cliente": "1244 - CENTRO PRATICHE AUTO SRL",
+    "indirizzo": "VIA DEL LAVORO 68 - CASALECCHIO DI RENO, tel.051593934"
+   },
+   {
+    "data": "18/12/2026",
+    "fascia": "P",
+    "funzionario": "MATALONE VINCENZO",
+    "tipologia": "Patenti A/B/AM guide",
+    "localita": "BOLOGNA (BO) VIA BENEDETTO MARCELLO 8/D",
+    "cliente": "0063 - DRIVE SYSTEM",
+    "indirizzo": "VIA BENEDETTO MARCELLO 8/D - BOLOGNA, tel.051/476959"
+   },
+   {
+    "data": "18/12/2026",
+    "fascia": "P",
+    "funzionario": "PALUMBO ANTONIO",
+    "tipologia": "Patenti A/B/AM guide",
+    "localita": "CASALECCHIO DI RENO (BO) VIA CARDUCCI 23-25",
+    "cliente": "9115 - SINERGY 2",
+    "indirizzo": "VIA CARDUCCI 23-25 - CASALECCHIO DI RENO, tel.051 /9911470"
+   },
+   {
+    "data": "18/12/2026",
+    "fascia": "P",
+    "funzionario": "RIGHETTI MARINELLA",
+    "tipologia": "Patenti A/B/AM guide",
+    "localita": "Anzola dell'Emilia (BO) VIA AMENDOLA SNC",
+    "cliente": "0803 - MATTEUZZI 1",
+    "indirizzo": "VIA MARCO EMILIO LEPIDO 18/2 - BOLOGNA, tel.051 401175"
+   },
+   {
+    "data": "18/12/2026",
+    "fascia": "P",
+    "funzionario": "SCARMOZZINO GIUSEPPE",
+    "tipologia": "Revisioni esterne",
+    "localita": "Sasso Marconi (BO) VIA PORRETTANA 351/535 (c/o TUTTOGOMME SRL)",
+    "cliente": "1343 - AGENZIA COLLINA DI ANTONELLI MARGHERITA E C. SNC",
+    "indirizzo": "VIALE KENNEDY 33 - Sasso Marconi, tel.051/842993"
+   },
+   {
+    "data": "18/12/2026",
+    "fascia": "P",
+    "funzionario": "VERARDI LUCIA",
+    "tipologia": "Patenti D/DE/CE/C/BE guide",
+    "localita": "ARGELATO (BO) VIA NUOVA FUNO 14",
+    "cliente": "0097 - MELCHIORRE 4",
+    "indirizzo": "VIA NUOVA FUNO 14 - ARGELATO, tel.051 /860706"
+   },
+   {
+    "data": "18/12/2026",
+    "fascia": "P",
+    "funzionario": "ZANOTTI GIOVANNI",
+    "tipologia": "Revisioni mezzi pesanti",
+    "localita": "SAN GIOVANNI IN PERSICETO (BO) VIA SABIN 37 (c/o OFFICINE MARTINI SRL)",
+    "cliente": "1156 - AG.CENTRALE S.LAZZARO",
+    "indirizzo": "VIA EMILIA 48 - SAN LAZZARO DI SAVENA, tel.051 /460326"
+   },
+   {
+    "data": "18/12/2026",
+    "fascia": "P",
+    "funzionario": "ZOTTI FRANCESCO",
+    "tipologia": "(A) Revisioni mezzi pesanti",
+    "localita": "SAN GIOVANNI IN PERSICETO (BO) VIA SABIN 37 (c/o OFFICINE MARTINI SRL)",
+    "cliente": "1264 - AGENZIA CRONOS DI COLANTONI GIULIANA LUGO 1/BC - BOLOGNA, tel.051/4187682",
+    "indirizzo": ""
+   },
+   {
+    "data": "18/12/2026",
+    "fascia": "MP",
+    "funzionario": "SGARZI FRANCO",
     "tipologia": "Collaudi Bombole",
     "localita": "SAN LAZZARO DI SAVENA (BO) Via Emilia Levante 518 (c/o S.F.B.M.)",
     "cliente": "O026 - S.F.B.M.",
