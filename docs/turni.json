@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-16T00:01+01:00",
+ "aggiornato": "2026-12-16T12:01+01:00",
  "fonte": "https://www.ilportaledellautomobilista.it/gms/turni/19",
  "giorni": {
   "16/12/2026": [
@@ -114,15 +114,6 @@
    {
     "data": "16/12/2026",
     "fascia": "P",
-    "funzionario": "MANNO DONATELLA",
-    "tipologia": "Patenti A/B/AM guide",
-    "localita": "CASALECCHIO DI RENO (BO) VIA GALLERIA RONZANI 7",
-    "cliente": "9112 - BOSCHI PROGRAMMA 3",
-    "indirizzo": "VIA RONZANI 7 - CASALECCHIO DI RENO (BO), tel.51571343"
-   },
-   {
-    "data": "16/12/2026",
-    "fascia": "P",
     "funzionario": "MATALONE VINCENZO",
     "tipologia": "Patenti A/B/AM guide",
     "localita": "BUDRIO (BO) VIA ZANARDI 4",
@@ -173,6 +164,15 @@
     "localita": "Alto Reno Terme (BO) Porretta Terme - VIA LUNGORENO 15/17",
     "cliente": "0806 - IL PUNTO DI ZACCANTI F",
     "indirizzo": "VIA LUNGORENO 15-17 - PORRETTA TERME, tel.0534/22743"
+   },
+   {
+    "data": "16/12/2026",
+    "fascia": "P",
+    "funzionario": "SCARMOZZINO PIERO",
+    "tipologia": "Patenti A/B/AM guide",
+    "localita": "CASALECCHIO DI RENO (BO) VIA GALLERIA RONZANI 7",
+    "cliente": "9112 - BOSCHI PROGRAMMA 3",
+    "indirizzo": "VIA RONZANI 7 - CASALECCHIO DI RENO (BO), tel.51571343"
    },
    {
     "data": "16/12/2026",
