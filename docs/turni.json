@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-18T00:02+01:00",
+ "aggiornato": "2026-12-18T15:01+01:00",
  "fonte": "https://www.ilportaledellautomobilista.it/gms/turni/19",
  "giorni": {
   "18/12/2026": [
@@ -325,6 +325,15 @@
    {
     "data": "21/12/2026",
     "fascia": "M",
+    "funzionario": "ACERBI MARCO",
+    "tipologia": "Patenti Teorie Informatizzate - Aula 02",
+    "localita": "BOLOGNA (BO) VIA DELL'INDUSTRIA 13/17 (Sede UMC Bologna)",
+    "cliente": "AUL2 - Aula 2 - MCTC Aula informatiz.",
+    "indirizzo": "Via Dell'Industria 13/17 - Bologna"
+   },
+   {
+    "data": "21/12/2026",
+    "fascia": "M",
     "funzionario": "BARTOLONE ADELINA",
     "tipologia": "Patenti Teorie Informatizzate - Aula 01",
     "localita": "BOLOGNA (BO) VIA DELL'INDUSTRIA 13/17 (Sede UMC Bologna)",
@@ -348,15 +357,6 @@
     "localita": "BOLOGNA (BO) VERIFICARE DEPOSITO SUL PORTALE (c/o TPER BOLOGNA - VARI DEPOSITI)",
     "cliente": "O027 - TPER SEDE LEGALE",
     "indirizzo": "VIA DEL SALICETO 3 - BOLOGNA, tel.051/350111"
-   },
-   {
-    "data": "21/12/2026",
-    "fascia": "M",
-    "funzionario": "MATALONE VINCENZO",
-    "tipologia": "Patenti Teorie Informatizzate - Aula 02",
-    "localita": "BOLOGNA (BO) VIA DELL'INDUSTRIA 13/17 (Sede UMC Bologna)",
-    "cliente": "AUL2 - Aula 2 - MCTC Aula informatiz.",
-    "indirizzo": "Via Dell'Industria 13/17 - Bologna"
    },
    {
     "data": "21/12/2026",
