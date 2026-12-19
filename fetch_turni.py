@@ -3,11 +3,12 @@ import json, re, subprocess, sys, tempfile, datetime, os
 from zoneinfo import ZoneInfo
 from urllib.parse import urljoin, unquote
 import requests
+from requests.adapters import HTTPAdapter
+from urllib3.util.retry import Retry
 from bs4 import BeautifulSoup
 
 LISTA = "https://www.ilportaledellautomobilista.it/gms/turni/19"   # pagina "Turni operativi"
 UA = {"User-Agent": "Mozilla/5.0 (turni-app; uso personale)"}
-INCLUDI_ISPETTORI = False  # True = aggiunge anche gli ispettori autorizzati (PDF "IA-...")
 
 
 # ---------- lettura del testo dal PDF ----------
@@ -113,42 +114,14 @@ def parse_umc(testo):
     return righe
 
 
-# ---------- PDF "Ispettori autorizzati" ----------
-REC_IA = re.compile(
-    r"(\d{3,})\s+(\d{2}/\d{2}/\d{4})\s+(.+?)\s+"
-    r"\(([A-Z0-9]+)\)\s+(.+?)(?=\s\d{3,}\s+\d{2}/\d{2}/\d{4}\s|$)"
-)
-
-def parse_ia(testo):
-    t = re.sub(r"ISPETTORI AUTORIZZATI.*?Sede operativa", " ", testo, flags=re.S | re.I)
-    t = re.sub(r"\s+", " ", t).strip()
-    righe = []
-    for m in REC_IA.finditer(t):
-        _, data, nome, _, sede = m.groups()
-        sede = re.sub(r"\s*\([A-Z0-9]{3,6}\)\s*$", "", sede.strip())
-        seg = [x.strip() for x in sede.split(" - ")]
-        righe.append({
-            "data": data,
-            "fascia": "",
-            "funzionario": nome.strip(),
-            "tipologia": "Ispettore autorizzato",
-            "localita": seg[-1] if len(seg) > 1 else "",
-            "cliente": seg[0],
-            "indirizzo": " - ".join(seg[1:-1]) if len(seg) > 2 else "",
-        })
-    return righe
-
-
-def parse_testo(testo):
-    if re.search(r"ISPETTORI AUTORIZZATI", testo, re.I):
-        return parse_ia(testo) if INCLUDI_ISPETTORI else []
-    return parse_umc(testo)
-
 def leggi_pdf(path):
     for nome, f in (("pypdf", testo_pypdf), ("pdftotext", testo_pdftotext)):
         t = f(path)
         if t.strip():
-            righe = parse_testo(t)
+            if re.search(r"ISPETTORI AUTORIZZATI", t, re.I):
+                print("  saltato (ispettori autorizzati)")
+                return []
+            righe = parse_umc(t)
             if righe:
                 print("  letto con", nome)
                 return righe
@@ -198,6 +171,9 @@ def scarica_giorno(s, data_str, urls, giorni):
         if not scelto:
             print(data_str, "- nessun PDF allegato")
             continue
+        if re.match(r"IA[\s_\-]", scelto[0], re.I):
+            print(data_str, "- saltato (file IA escluso):", scelto[0])
+            continue
         tutti = [nome_allegato(x) for x in det.find_all("a", string=re.compile("Scarica", re.I))]
         print(data_str, "- allegati:", ", ".join(dict.fromkeys(tutti)), "-> scelto:", scelto[0])
         link = scelto[1]
@@ -233,8 +209,13 @@ def main():
     ultimo = max(richiesti_dates)
     print("Giorni cercati (base):", ", ".join(d.strftime("%d/%m/%Y") for d in sorted(richiesti_dates)))
 
+    retry = Retry(total=3, backoff_factor=1, status_forcelist=(500, 502, 503, 504))
+    adapter = HTTPAdapter(max_retries=retry)
     s = requests.Session()
+    s.mount("https://", adapter)
+    s.mount("http://", adapter)
     s.headers.update(UA)
+
     soup = BeautifulSoup(s.get(LISTA, timeout=30).text, "html.parser")
 
     # Raccoglie tutte le date disponibili sul portale
