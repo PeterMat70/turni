@@ -1,14 +1,31 @@
 """Scarica i PDF dei turni (UMC Bologna), li legge e scrive docs/turni.json."""
-import json, re, subprocess, sys, tempfile, datetime, os
+import datetime
+import json
+import os
+import re
+import subprocess
+import sys
+import tempfile
+import time
+from urllib.parse import unquote, urljoin
 from zoneinfo import ZoneInfo
-from urllib.parse import urljoin, unquote
+
 import requests
+from bs4 import BeautifulSoup
 from requests.adapters import HTTPAdapter
 from urllib3.util.retry import Retry
-from bs4 import BeautifulSoup
 
 LISTA = "https://www.ilportaledellautomobilista.it/gms/turni/19"   # pagina "Turni operativi"
-UA = {"User-Agent": "Mozilla/5.0 (turni-app; uso personale)"}
+UA = {
+    "User-Agent": (
+        "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
+        "AppleWebKit/537.36 (KHTML, like Gecko) "
+        "Chrome/131.0.0.0 Safari/537.36"
+    ),
+    "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,application/pdf,*/*;q=0.8",
+    "Accept-Language": "it-IT,it;q=0.9",
+    "Connection": "close",
+}
 
 
 # ---------- lettura del testo dal PDF ----------
@@ -26,6 +43,7 @@ def testo_pypdf(path):
     except Exception as e:
         print("  pypdf:", e)
         return ""
+
 
 def testo_pdftotext(path):
     try:
@@ -53,6 +71,7 @@ VIE = (
     r"(?:Via|Viale|Piazza|Piazzale|Corso|Strada|Largo|"
     r"Vicolo|Borgo|Contrada|Frazione|Localit[aà])"
 )
+
 
 def parse_umc(testo):
     t = HDR_UMC.sub(" ", testo)
@@ -138,6 +157,7 @@ def nome_allegato(a):
     h = a.get("href", "").split("?")[0].split(";")[0]
     return unquote(h.rsplit("/", 1)[-1]).replace("$0020", " ")
 
+
 def scegli_allegato(links):
     """Un solo file: quello. Piu' file: quello con AGG e il progressivo piu' alto
     (AGG senza numero vale 0); se nessuno ha AGG, il primo."""
@@ -166,23 +186,50 @@ def scarica_giorno(s, data_str, urls, giorni):
     """Scarica e legge i PDF associati a una singola data. Restituisce il numero di PDF trovati."""
     trovati = 0
     for url in urls:
-        det = BeautifulSoup(s.get(url, timeout=30).text, "html.parser")
-        scelto = scegli_allegato(det.find_all("a", string=re.compile("Scarica", re.I)))
+        time.sleep(1)
+        try:
+            r_det = s.get(url, headers={"Referer": LISTA}, timeout=30)
+            r_det.raise_for_status()
+        except Exception as e:
+            print(data_str, "- errore apertura pagina dettaglio:", e)
+            continue
+
+        det = BeautifulSoup(r_det.text, "html.parser")
+        links = det.find_all("a", string=re.compile("Scarica", re.I))
+        scelto = scegli_allegato(links)
         if not scelto:
             print(data_str, "- nessun PDF allegato")
             continue
         if re.match(r"IA[\s_\-]", scelto[0], re.I):
             print(data_str, "- saltato (file IA escluso):", scelto[0])
             continue
-        tutti = [nome_allegato(x) for x in det.find_all("a", string=re.compile("Scarica", re.I))]
+
+        tutti = [nome_allegato(x) for x in links]
         print(data_str, "- allegati:", ", ".join(dict.fromkeys(tutti)), "-> scelto:", scelto[0])
         link = scelto[1]
         trovati += 1
-        pdf = s.get(urljoin(url, link["href"]), timeout=60)
+
+        time.sleep(2)
+        try:
+            pdf = s.get(urljoin(url, link["href"]), headers={"Referer": url}, timeout=60)
+            pdf.raise_for_status()
+        except Exception as e:
+            print(data_str, "- errore download PDF:", e)
+            continue
+
+        if not pdf.content.startswith(b"%PDF"):
+            print(data_str, "- risposta non valida (non e' un PDF):", scelto[0])
+            continue
+
         with tempfile.NamedTemporaryFile(suffix=".pdf", delete=False) as f:
             f.write(pdf.content)
-        righe = leggi_pdf(f.name)
-        os.unlink(f.name)
+            tmp_path = f.name
+        try:
+            righe = leggi_pdf(tmp_path)
+        finally:
+            if os.path.exists(tmp_path):
+                os.unlink(tmp_path)
+
         print(data_str, "-", len(righe), "righe")
         if righe:
             lista = giorni.setdefault(data_str, [])
@@ -209,14 +256,16 @@ def main():
     ultimo = max(richiesti_dates)
     print("Giorni cercati (base):", ", ".join(d.strftime("%d/%m/%Y") for d in sorted(richiesti_dates)))
 
-    retry = Retry(total=3, backoff_factor=1, status_forcelist=(500, 502, 503, 504))
+    retry = Retry(total=3, backoff_factor=1.5, status_forcelist=(500, 502, 503, 504))
     adapter = HTTPAdapter(max_retries=retry)
     s = requests.Session()
     s.mount("https://", adapter)
     s.mount("http://", adapter)
     s.headers.update(UA)
 
-    soup = BeautifulSoup(s.get(LISTA, timeout=30).text, "html.parser")
+    r_lista = s.get(LISTA, timeout=30)
+    r_lista.raise_for_status()
+    soup = BeautifulSoup(r_lista.text, "html.parser")
 
     # Raccoglie tutte le date disponibili sul portale
     disponibili = {}
@@ -274,6 +323,7 @@ def main():
     with open("docs/turni.json", "w", encoding="utf-8") as f:
         json.dump(out, f, ensure_ascii=False, indent=1)
     print("turni.json aggiornato.")
+
 
 if __name__ == "__main__":
     main()
