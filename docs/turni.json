@@ -1,126 +1,7 @@
 {
- "aggiornato": "2026-12-23T00:02+01:00",
+ "aggiornato": "2026-12-24T00:01+01:00",
  "fonte": "https://www.ilportaledellautomobilista.it/gms/turni/19",
  "giorni": {
-  "23/12/2026": [
-   {
-    "data": "23/12/2026",
-    "fascia": "M",
-    "funzionario": "FRANZONI LORENZO",
-    "tipologia": "Patenti A guide",
-    "localita": "BOLOGNA (BO) VIA DELL'INDUSTRIA 13/17 (Sede UMC Bologna)",
-    "cliente": "MCTC - UMC BOLOGNA",
-    "indirizzo": "VIA DELL'INDUSTRIA 13/17 - BOLOGNA (BO), tel.0516046111"
-   },
-   {
-    "data": "23/12/2026",
-    "fascia": "M",
-    "funzionario": "SCARMOZZINO PIERO",
-    "tipologia": "Patenti A guide",
-    "localita": "BOLOGNA (BO) VIA DELL'INDUSTRIA 13/17 (Sede UMC Bologna)",
-    "cliente": "MCTC - UMC BOLOGNA",
-    "indirizzo": "VIA DELL'INDUSTRIA 13/17 - BOLOGNA (BO), tel.0516046111"
-   },
-   {
-    "data": "23/12/2026",
-    "fascia": "P",
-    "funzionario": "ACERBI MARCO",
-    "tipologia": "Patenti A/B/AM guide",
-    "localita": "BOLOGNA (BO) VIA SANT'ISAIA 6 C-D",
-    "cliente": "0839 - LETSDRIVE SANT'ISAIA",
-    "indirizzo": "VIA SANT'ISAIA 6 C-D - BOLOGNA, tel.051 /332653"
-   },
-   {
-    "data": "23/12/2026",
-    "fascia": "P",
-    "funzionario": "BARTOLONE ADELINA",
-    "tipologia": "Patenti A/B/AM guide",
-    "localita": "CASALECCHIO DI RENO (BO) VIA CARDUCCI 23-25",
-    "cliente": "9115 - SINERGY 2",
-    "indirizzo": "VIA CARDUCCI 23-25 - CASALECCHIO DI RENO, tel.051 /9911470"
-   },
-   {
-    "data": "23/12/2026",
-    "fascia": "P",
-    "funzionario": "CASANOVA FAUSTO",
-    "tipologia": "Patenti D/DE/CE/C/BE guide",
-    "localita": "Bologna (BO) VIA DELL'ARTIGIANO n.52",
-    "cliente": "X003 - CONSORZIO AUTOSCUOLE BOLOGNESI",
-    "indirizzo": "Via dell'artigiano n.52 - Bologna, tel.051513058"
-   },
-   {
-    "data": "23/12/2026",
-    "fascia": "P",
-    "funzionario": "CONTESSA MAURO CIRO LUCA",
-    "tipologia": "Patenti D/DE/CE/C/BE guide",
-    "localita": "SASSO MARCONI (BO) VIA KENNEDY 4",
-    "cliente": "0838 - AUTOSCUOLA SASSO MARCONI",
-    "indirizzo": "VIA KENNEDY 4 - SASSO MARCONI, tel.051 /841319"
-   },
-   {
-    "data": "23/12/2026",
-    "fascia": "P",
-    "funzionario": "DELL'ISOLA ANGELO",
-    "tipologia": "Patenti B guide",
-    "localita": "BOLOGNA (BO) VIA SAMOGGIA 4/D",
-    "cliente": "0718 - AUTOSCUOLA GALLETTI E PAGNONI",
-    "indirizzo": "VIA SAMOGGIA 4/D - BOLOGNA, tel.0516194319"
-   },
-   {
-    "data": "23/12/2026",
-    "fascia": "P",
-    "funzionario": "FRANZONI LORENZO",
-    "tipologia": "Patenti A/B/AM guide",
-    "localita": "BARICELLA (BO) VIA E BERLINGUER 25/4",
-    "cliente": "0788 - AUTOSCUOLA BARICELLA",
-    "indirizzo": "VIA BERLINGUER, 25 - BARICELLA (BO), tel.051 6592350"
-   },
-   {
-    "data": "23/12/2026",
-    "fascia": "P",
-    "funzionario": "MATALONE VINCENZO",
-    "tipologia": "Patenti A/B/AM guide",
-    "localita": "BOLOGNA (BO) VIA FIORAVANTI 86/A",
-    "cliente": "0785 - AUTOSCUOLA ASSO S.R.L",
-    "indirizzo": "VIA ARISTOTILE FIORAVANTI - BOLOGNA, tel.051377211"
-   },
-   {
-    "data": "23/12/2026",
-    "fascia": "P",
-    "funzionario": "PALUMBO ANTONIO",
-    "tipologia": "Patenti A/B/AM guide",
-    "localita": "CASTEL MAGGIORE (BO) VIA GRAMSCI 104",
-    "cliente": "0044 - TUGNOLI 2",
-    "indirizzo": "VIA A. GRAMSCI 104 - CASTELMAGGIORE, tel.51712123"
-   },
-   {
-    "data": "23/12/2026",
-    "fascia": "P",
-    "funzionario": "STICCHI ANDREA",
-    "tipologia": "Patenti B/AM/A1 guide",
-    "localita": "Borgo Tossignano (BO) Via Della Resistenza 9",
-    "cliente": "0079 - MA.BO.",
-    "indirizzo": "BORGO TOSSIGNANO VIA DELLA RESISTENZA, 9 - BORGO TOSSIGNANO, tel.054290271"
-   },
-   {
-    "data": "23/12/2026",
-    "fascia": "P",
-    "funzionario": "ZANOTTI GIOVANNI",
-    "tipologia": "Collaudi CNG4",
-    "localita": "Sasso Marconi (BO) VIA FIACCACOLLO 1 (c/o MASCAGNI ENERGY SRL)",
-    "cliente": "1343 - AGENZIA COLLINA DI ANTONELLI MARGHERITA E C. SNC",
-    "indirizzo": "VIALE KENNEDY 33 - Sasso Marconi, tel.051/842993"
-   },
-   {
-    "data": "23/12/2026",
-    "fascia": "MP",
-    "funzionario": "FALCO ATTILIO",
-    "tipologia": "Collaudi Bombole",
-    "localita": "SAN LAZZARO DI SAVENA (BO) Via Emilia Levante 518 (c/o S.F.B.M.)",
-    "cliente": "O026 - S.F.B.M.",
-    "indirizzo": "Via Emilia Levante 518 - SAN LAZZARO DI SAVENA, tel.051 6255140"
-   }
-  ],
   "24/12/2026": [
    {
     "data": "24/12/2026",
@@ -157,6 +38,89 @@
     "localita": "Bologna (BO) PIAZZA PORTA MASCARELLA N. 1/CD",
     "cliente": "0848 - POMETTI SIMONA SRL",
     "indirizzo": "Piazza di Porta Mascarella 1/CD - BOLOGNA, tel.051 240750"
+   }
+  ],
+  "28/12/2026": [
+   {
+    "data": "28/12/2026",
+    "fascia": "M",
+    "funzionario": "VERARDI LUCIA",
+    "tipologia": "Patenti Teorie Informatizzate - Aula 01",
+    "localita": "BOLOGNA (BO) VIA DELL'INDUSTRIA 13/17 (Sede UMC Bologna)",
+    "cliente": "A1NJ - Aula 1 - Quiz. informat. (presenti sessioni con jammer disattivato)",
+    "indirizzo": "Via Dell'Industria 13/17 - Bologna, tel.0516046111"
+   },
+   {
+    "data": "28/12/2026",
+    "fascia": "P",
+    "funzionario": "BARTOLONE ADELINA",
+    "tipologia": "Patenti A/B/AM guide",
+    "localita": "San Giovanni in Persiceto (BO) CIRC. LIBERAZIONE 2",
+    "cliente": "0843 - AUTOSCUOLA SANGIO SRL Circonvallazione Liberazione, 2 - San Giovanni in Persiceto, tel.516810091",
+    "indirizzo": ""
+   },
+   {
+    "data": "28/12/2026",
+    "fascia": "P",
+    "funzionario": "BRUNETTI ADAMO",
+    "tipologia": "Patenti A/B/AM guide",
+    "localita": "BOLOGNA (BO) VIA S. DONATO 135",
+    "cliente": "0091 - BASSINI 4",
+    "indirizzo": "VIA S. DONATO 135 - BOLOGNA, tel.051 /504842"
+   },
+   {
+    "data": "28/12/2026",
+    "fascia": "P",
+    "funzionario": "CONTESSA MAURO CIRO LUCA",
+    "tipologia": "Patenti A/B/AM guide",
+    "localita": "BOLOGNA (BO) VIA BENEDETTO MARCELLO 8/D",
+    "cliente": "0063 - DRIVE SYSTEM",
+    "indirizzo": "VIA BENEDETTO MARCELLO 8/D - BOLOGNA, tel.051/476959"
+   },
+   {
+    "data": "28/12/2026",
+    "fascia": "P",
+    "funzionario": "FRANZONI LORENZO",
+    "tipologia": "Patenti A/B/AM guide",
+    "localita": "CASTENASO (BO) VIA MAZZINI 41/E",
+    "cliente": "0801 - SCUOLA GUIDA CASTENASO",
+    "indirizzo": "VIA MAZZINI 41/E - CASTENASO, tel.051 /0567696"
+   },
+   {
+    "data": "28/12/2026",
+    "fascia": "P",
+    "funzionario": "MATALONE VINCENZO",
+    "tipologia": "Patenti A/B/AM guide",
+    "localita": "MONGHIDORO (BO) VIA GARIBALDI 34",
+    "cliente": "0702 - AUTOSCUOLA CHECK-UP",
+    "indirizzo": "VIA G. GARIBALDI, 34 - MONGHIDORO, tel.0516555258"
+   },
+   {
+    "data": "28/12/2026",
+    "fascia": "P",
+    "funzionario": "PALUMBO ANTONIO",
+    "tipologia": "Patenti A/B/AM guide",
+    "localita": "BOLOGNA (BO) VIA ARNO 21/2",
+    "cliente": "0822 - NUOVA MINARELLI",
+    "indirizzo": "Via Arno 21/2 - Bologna, tel.051-544704"
+   },
+   {
+    "data": "28/12/2026",
+    "fascia": "P",
+    "funzionario": "RIGHETTI MARINELLA",
+    "tipologia": "Patenti A/B/AM guide",
+    "localita": "ANZOLA DELL'EMILIA (BO) VIA EMILIA 201",
+    "cliente": "0852 - Autoscuola Guido Grandi",
+    "indirizzo": "Via Emilia 201 - Anzola Dell'Emilia, tel.051734150"
+   },
+   {
+    "data": "28/12/2026",
+    "fascia": "P",
+    "funzionario": "VERARDI LUCIA",
+    "tipologia": "Patenti D/DE/CE/C/BE guide",
+    "localita": "MINERBIO (BO) VIA GARIBALDI 88",
+    "cliente": "X001 - CONSORZIO PATENTI BIGNAMI",
+    "indirizzo": "VIA CAVOUR 68 - MINERBIO, tel.051 /878757"
    }
   ]
  }
