@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-25T00:02+01:00",
+ "aggiornato": "2026-12-28T00:01+01:00",
  "fonte": "https://www.ilportaledellautomobilista.it/gms/turni/19",
  "giorni": {
   "28/12/2026": [
@@ -83,6 +83,35 @@
     "localita": "MINERBIO (BO) VIA GARIBALDI 88",
     "cliente": "X001 - CONSORZIO PATENTI BIGNAMI",
     "indirizzo": "VIA CAVOUR 68 - MINERBIO, tel.051 /878757"
+   }
+  ],
+  "29/12/2026": [
+   {
+    "data": "29/12/2026",
+    "fascia": "M",
+    "funzionario": "PALUMBO ANTONIO",
+    "tipologia": "Patenti A/B/AM guide",
+    "localita": "OZZANO DELL'EMILIA (BO) VIA A. GRAMSCI 5",
+    "cliente": "0845 - DRIVE SYSTEM 8",
+    "indirizzo": "Via Gramsci 5 - Ozzano dell'Emilia, tel.051799176"
+   },
+   {
+    "data": "29/12/2026",
+    "fascia": "P",
+    "funzionario": "PALUMBO ANTONIO",
+    "tipologia": "Patenti A/B/AM guide",
+    "localita": "IMOLA (BO) VIALE RIVALTA 11",
+    "cliente": "0016 - CO D.A.I.",
+    "indirizzo": "VIALE RIVALTA, 11 - IMOLA, tel.0542-24150"
+   },
+   {
+    "data": "29/12/2026",
+    "fascia": "MP",
+    "funzionario": "CONTESSA MAURO CIRO LUCA",
+    "tipologia": "Revisioni mezzi pesanti",
+    "localita": "SAN GIOVANNI IN PERSICETO (BO) VIA SABIN 37 (c/o OFFICINE MARTINI SRL)",
+    "cliente": "1156 - AG.CENTRALE S.LAZZARO",
+    "indirizzo": "VIA EMILIA 48 - SAN LAZZARO DI SAVENA, tel.051 /460326"
    }
   ]
  }
