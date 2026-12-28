@@ -1,90 +1,7 @@
 {
- "aggiornato": "2026-12-28T00:01+01:00",
+ "aggiornato": "2026-12-29T00:02+01:00",
  "fonte": "https://www.ilportaledellautomobilista.it/gms/turni/19",
  "giorni": {
-  "28/12/2026": [
-   {
-    "data": "28/12/2026",
-    "fascia": "M",
-    "funzionario": "VERARDI LUCIA",
-    "tipologia": "Patenti Teorie Informatizzate - Aula 01",
-    "localita": "BOLOGNA (BO) VIA DELL'INDUSTRIA 13/17 (Sede UMC Bologna)",
-    "cliente": "A1NJ - Aula 1 - Quiz. informat. (presenti sessioni con jammer disattivato)",
-    "indirizzo": "Via Dell'Industria 13/17 - Bologna, tel.0516046111"
-   },
-   {
-    "data": "28/12/2026",
-    "fascia": "P",
-    "funzionario": "BARTOLONE ADELINA",
-    "tipologia": "Patenti A/B/AM guide",
-    "localita": "San Giovanni in Persiceto (BO) CIRC. LIBERAZIONE 2",
-    "cliente": "0843 - AUTOSCUOLA SANGIO SRL Circonvallazione Liberazione, 2 - San Giovanni in Persiceto, tel.516810091",
-    "indirizzo": ""
-   },
-   {
-    "data": "28/12/2026",
-    "fascia": "P",
-    "funzionario": "BRUNETTI ADAMO",
-    "tipologia": "Patenti A/B/AM guide",
-    "localita": "BOLOGNA (BO) VIA S. DONATO 135",
-    "cliente": "0091 - BASSINI 4",
-    "indirizzo": "VIA S. DONATO 135 - BOLOGNA, tel.051 /504842"
-   },
-   {
-    "data": "28/12/2026",
-    "fascia": "P",
-    "funzionario": "CONTESSA MAURO CIRO LUCA",
-    "tipologia": "Patenti A/B/AM guide",
-    "localita": "BOLOGNA (BO) VIA BENEDETTO MARCELLO 8/D",
-    "cliente": "0063 - DRIVE SYSTEM",
-    "indirizzo": "VIA BENEDETTO MARCELLO 8/D - BOLOGNA, tel.051/476959"
-   },
-   {
-    "data": "28/12/2026",
-    "fascia": "P",
-    "funzionario": "FRANZONI LORENZO",
-    "tipologia": "Patenti A/B/AM guide",
-    "localita": "CASTENASO (BO) VIA MAZZINI 41/E",
-    "cliente": "0801 - SCUOLA GUIDA CASTENASO",
-    "indirizzo": "VIA MAZZINI 41/E - CASTENASO, tel.051 /0567696"
-   },
-   {
-    "data": "28/12/2026",
-    "fascia": "P",
-    "funzionario": "MATALONE VINCENZO",
-    "tipologia": "Patenti A/B/AM guide",
-    "localita": "MONGHIDORO (BO) VIA GARIBALDI 34",
-    "cliente": "0702 - AUTOSCUOLA CHECK-UP",
-    "indirizzo": "VIA G. GARIBALDI, 34 - MONGHIDORO, tel.0516555258"
-   },
-   {
-    "data": "28/12/2026",
-    "fascia": "P",
-    "funzionario": "PALUMBO ANTONIO",
-    "tipologia": "Patenti A/B/AM guide",
-    "localita": "BOLOGNA (BO) VIA ARNO 21/2",
-    "cliente": "0822 - NUOVA MINARELLI",
-    "indirizzo": "Via Arno 21/2 - Bologna, tel.051-544704"
-   },
-   {
-    "data": "28/12/2026",
-    "fascia": "P",
-    "funzionario": "RIGHETTI MARINELLA",
-    "tipologia": "Patenti A/B/AM guide",
-    "localita": "ANZOLA DELL'EMILIA (BO) VIA EMILIA 201",
-    "cliente": "0852 - Autoscuola Guido Grandi",
-    "indirizzo": "Via Emilia 201 - Anzola Dell'Emilia, tel.051734150"
-   },
-   {
-    "data": "28/12/2026",
-    "fascia": "P",
-    "funzionario": "VERARDI LUCIA",
-    "tipologia": "Patenti D/DE/CE/C/BE guide",
-    "localita": "MINERBIO (BO) VIA GARIBALDI 88",
-    "cliente": "X001 - CONSORZIO PATENTI BIGNAMI",
-    "indirizzo": "VIA CAVOUR 68 - MINERBIO, tel.051 /878757"
-   }
-  ],
   "29/12/2026": [
    {
     "data": "29/12/2026",
@@ -112,6 +29,71 @@
     "localita": "SAN GIOVANNI IN PERSICETO (BO) VIA SABIN 37 (c/o OFFICINE MARTINI SRL)",
     "cliente": "1156 - AG.CENTRALE S.LAZZARO",
     "indirizzo": "VIA EMILIA 48 - SAN LAZZARO DI SAVENA, tel.051 /460326"
+   }
+  ],
+  "30/12/2026": [
+   {
+    "data": "30/12/2026",
+    "fascia": "M",
+    "funzionario": "MATALONE VINCENZO",
+    "tipologia": "Revisione patenti A/B solo teorie",
+    "localita": "BOLOGNA (BO) VIA DELL'INDUSTRIA 13/17 (Sede UMC Bologna)",
+    "cliente": "A1NJ - Aula 1 - Quiz. informat. (presenti sessioni con jammer disattivato)",
+    "indirizzo": "Via Dell'Industria 13/17 - Bologna, tel.0516046111"
+   },
+   {
+    "data": "30/12/2026",
+    "fascia": "P",
+    "funzionario": "BARTOLONE ADELINA",
+    "tipologia": "Patenti A/B/AM guide",
+    "localita": "MINERBIO (BO) VIA GARIBALDI 88",
+    "cliente": "0819 - PATENTI BIGNAMI SRL",
+    "indirizzo": "VIA GARIBALDI 88 - MINERBIO, tel.051 878757"
+   },
+   {
+    "data": "30/12/2026",
+    "fascia": "P",
+    "funzionario": "CONTESSA MAURO CIRO LUCA",
+    "tipologia": "Patenti D/DE/CE/C/BE guide",
+    "localita": "ANZOLA DELL'EMILIA (BO) VIA EMILIA 201/A",
+    "cliente": "X002 - CONSORZIO GRANDI AUTOSCUOLE",
+    "indirizzo": "VIALE A. DE GASPERI N. 24/H - BOLOGNA, tel.051-400651"
+   },
+   {
+    "data": "30/12/2026",
+    "fascia": "P",
+    "funzionario": "FRANZONI LORENZO",
+    "tipologia": "Revisioni mezzi pesanti",
+    "localita": "IMOLA (BO) VIA Buozzi 5 (c/o SICA SERVICE SRL)",
+    "cliente": "1250 - AUTO INF.VESPIGNANI 2",
+    "indirizzo": "VIA POLA 3 - IMOLA, tel.0542/628702"
+   },
+   {
+    "data": "30/12/2026",
+    "fascia": "P",
+    "funzionario": "MATALONE VINCENZO",
+    "tipologia": "Patenti A/B/AM guide",
+    "localita": "BOLOGNA (BO) VIA S. DONATO 135",
+    "cliente": "0091 - BASSINI 4",
+    "indirizzo": "VIA S. DONATO 135 - BOLOGNA, tel.051 /504842"
+   },
+   {
+    "data": "30/12/2026",
+    "fascia": "P",
+    "funzionario": "RIGHETTI MARINELLA",
+    "tipologia": "Patenti A/B/AM guide",
+    "localita": "MEDICINA (BO) VIA O.ARGENTESI 23/B",
+    "cliente": "0031 - MA.BO. MEDICINA",
+    "indirizzo": "VIA ARGENTESI, 23/b - MEDICINA, tel.051851903"
+   },
+   {
+    "data": "30/12/2026",
+    "fascia": "P",
+    "funzionario": "VERARDI LUCIA",
+    "tipologia": "Revisioni esterne per Ingegneri",
+    "localita": "BOLOGNA (BO) VERIFICARE DEPOSITO SUL PORTALE (c/o TPER BOLOGNA - VARI DEPOSITI)",
+    "cliente": "O027 - TPER SEDE LEGALE",
+    "indirizzo": "VIA DEL SALICETO 3 - BOLOGNA, tel.051/350111"
    }
   ]
  }
